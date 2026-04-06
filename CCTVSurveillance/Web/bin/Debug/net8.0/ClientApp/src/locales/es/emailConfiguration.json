@@ -1,0 +1,45 @@
+{
+  "columns": {
+    "emailFrom": "Correo del remitente",
+    "smtpHost": "Servidor SMTP",
+    "smtpPort": "Puerto SMTP",
+    "smtpUser": "Usuario SMTP",
+    "adminEmail": "Correo del administrador",
+    "configEmail": "Correo de configuración",
+    "sendEmailEnable": "Envío de correos habilitado"
+  },
+  "titles": {
+    "addEmailConfig": "Agregar configuración de correo",
+    "updateEmailConfig": "Actualizar configuración de correo"
+  },
+  "labels": {
+    "emailFrom": "Correo del remitente",
+    "smtpHost": "Servidor SMTP",
+    "smtpPort": "Puerto SMTP",
+    "smtpUser": "Usuario SMTP",
+    "smtpPass": "Contraseña SMTP",
+    "adminEmail": "Correo del administrador",
+    "configEmail": "Correo de configuración",
+    "enableEmailSending": "Habilitar envío de correos",
+    "isDefault": "Es predeterminado",
+    "isActive": "Está activo"
+  },
+  "placeholders": {
+    "emailFrom": "noreply@ejemplo.com",
+    "smtpHost": "smtp.ejemplo.com",
+    "smtpPort": "587",
+    "smtpUser": "usuario@ejemplo.com",
+    "smtpPass": "••••••••",
+    "adminEmail": "admin@ejemplo.com",
+    "configEmail": "config@ejemplo.com"
+  },
+  "errors": {
+    "emailRequired": "El correo del remitente es obligatorio",
+    "invalidEmail": "Formato de correo inválido",
+    "maxChars": "Máximo 100 caracteres permitidos",
+    "smtpHostRequired": "El servidor SMTP es obligatorio",
+    "smtpPortRequired": "El puerto SMTP es obligatorio",
+    "smtpUserRequired": "El usuario SMTP es obligatorio",
+    "smtpPassRequired": "La contraseña SMTP es obligatoria"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "title": "ایونٹ سمری",
+  "searchPlaceholder": "ایونٹس تلاش کریں...",
+  "export": "ایکسپورٹ",
+  "exportError": "ایکسپورٹ ناکام ہوگئی",
+  "fetchError": "ایونٹس حاصل کرنے میں ناکامی",
+  "columns": {
+    "image": "تصویر",
+    "alertImage": "الرٹ کی تصویر",
+    "eventDate": "ایونٹ کی تاریخ",
+    "location": "مقام",
+    "eventType": "ایونٹ کی قسم",
+    "eventDescription": "ایونٹ کی تفصیل",
+    "action": "عمل",
+    "viewEvent": "ایونٹ دیکھیں",
+    "color": "رنگ",
+    "unknownCamera": "نامعلوم کیمرا",
+    "noDate": "کوئی تاریخ نہیں"
+  }
+}

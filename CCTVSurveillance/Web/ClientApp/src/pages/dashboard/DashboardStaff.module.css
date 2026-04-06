@@ -1,0 +1,185 @@
+/* Dashboard.module.css */
+
+.cardBoxes {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    padding: 0;
+    background-color: unset;
+    flex-flow: nowrap;
+}
+
+.detectContainer {
+    margin-top: 16px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+    border-radius: 8px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+    position: relative;
+    text-align: center;
+    background-image: url('../../assets/img/comon/logo_dark_lowopacity.svg');
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: 87px;
+}
+
+.gridHeading {
+    margin: 0;
+    padding: 3px 0px 9px 0px;
+    color: #43A047;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+@media (max-width: 1300px) {
+    .cardBoxes {
+        flex-flow: wrap;
+    }
+
+    .card {
+        width: 47%;
+    }
+}
+
+@media (max-width: 650px) {
+    .card {
+        width: 100%;
+    }
+}
+
+.cardHeader {
+    font-size: 16px;
+    font-weight: 500;
+    color: #212121;
+}
+
+.cardContent {
+    text-align: right;
+}
+
+@media (max-width:650px) {
+    .cardContent {
+        text-align: center;
+    }
+}
+
+.cardContent h2 {
+    margin: 0;
+    font-size: 49px;
+    line-height: normal;
+    font-weight: 500;
+}
+
+.cardContent a {
+    background: #1E88E5;
+    color: white;
+    text-decoration: none;
+    border-radius: 15px;
+    padding: 10px 11px;
+    font-size: 13px;
+    line-height: 0;
+    margin: 0;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.cardContent button {
+    background: #1E88E5;
+    color: white;
+    text-decoration: none;
+    border-radius: 15px;
+    padding: 10px 11px;
+    font-size: 13px;
+    line-height: 0;
+    margin: 0;
+    display: inline-block;
+    cursor: pointer;
+    border: 2px solid transparent; /* Transparent border */
+    transition: all 0.3s ease; /* Optional: Add a transition effect */
+}
+
+    .cardContent button:hover {
+        background: #1565C0; /* Change background color on hover */
+        border: 2px solid #1565C0; /* Optional: Change border color on hover */
+    }
+
+.cardValue {
+    font-size: 28px;
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+.cardLink {
+    font-size: 14px;
+    font-weight: bold;
+    color: white;
+    background-color: #1976d2;
+    padding: 5px 10px;
+    border-radius: 4px;
+    text-decoration: none;
+    position: absolute;
+    bottom: 10px;
+}
+
+.cardBlue {
+    background-color: #e3f2fd;
+    border: 1px solid #bbdefb;
+}
+
+    .cardBlue h2 {
+        color: #1E88E5;
+    }
+
+    .cardBlue h2 {
+        color: #1E88E5;
+    }
+
+.cardOrange {
+    background-color: #fff3e0;
+    border: 1px solid #ffcc80;
+}
+
+    .cardOrange h2 {
+        color: #FF8901;
+    }
+
+.cardGreen {
+    background-color: #e8f5e9;
+    border: 1px solid #a5d6a7;
+}
+
+    .cardGreen h2 {
+        color: #43A047;
+    }
+
+
+.cardPurple {
+    background-color: #f3e5f5;
+    border: 1px solid #ce93d8;
+}
+
+    .cardPurple h2 {
+        color: #9C27B0;
+    }
+
+
+.cardRed {
+    background-color: #ffebee;
+    border: 1px solid #ef9a9a;
+}
+
+    .cardRed h2 {
+        color: #FF2818;
+    }
+
+.cctv_detect_img img {
+    border-radius: 15px;
+    padding: 5px;
+}

@@ -1,0 +1,169 @@
+import React, { useState, useEffect } from "react";
+import { DataGrid } from "@mui/x-data-grid";
+import { SMSConfigurationGrid } from '../../../common/tableGrid/data';
+import {
+    TextField,
+    Grid,
+    Button
+} from "@mui/material";
+import { PostDataAPI, GetDataAPI } from '../../../services/APIService';
+import ActionDialog from '../../../common/actionDialog/ActionDialog';
+import { GetUserInfo } from '../../../services/GetUserInfo';
+import { withSnackbar } from '../../../common/alert/withSnackbar';
+import AddNew from './addNew/AddNew';
+
+const SMSConfiguration = ({ ...props }) => {
+    let loginUser = JSON.parse(GetUserInfo());
+    const { showMessage } = props;
+
+    const [actiondialogState, setActionDialogState] = useState({
+        showHide: false, type: "confirm", message: "",
+    });
+
+    const [openNew, setOpenNew] = useState(false);
+    const [configId, setConfigId] = useState(null);
+    const [gridData, setGridData] = useState([]);
+    const [searchFilter, setSearchFilter] = useState('');
+    const [isLoading, setIsLoading] = useState(false);
+
+    const openNewDialog = () => {
+        setConfigId(null);
+        setOpenNew(true);
+    }
+
+    const closeNewDialog = () => {
+        setOpenNew(false);
+    }
+
+    const handleSuccessClose = (message) => {
+        showMessage("Success", message, "success", 4000);
+        setOpenNew(false);
+        loadEmailConfigurationGrid();
+    }
+
+    const showActionDialog = (message, type, onOk, onCancel) => {
+        setActionDialogState({
+            showHide: true,
+            type,
+            message,
+            onClickOk: onOk,
+            onClickCancel: onCancel
+        });
+    }
+
+    const handleAction = (id, action) => {
+        if (action === "Delete") {
+            showActionDialog("Are you sure you want to delete this record?", "confirm", function () {
+                deleteRecord(id)
+            });
+        } else if (action === "Edit") {
+            setConfigId(id);
+            setOpenNew(true);
+        }
+    };
+
+    const handleInputChange = (event) => {
+        setSearchFilter(event.target.value);
+    };
+
+    const deleteRecord = async (id) => {
+        setIsLoading(true);
+        try {
+            const params = { configId: id };
+            const { success } = await PostDataAPI("configurations/deleteSMSConfig", params, true);
+            setIsLoading(false);
+            if (success) {
+                showMessage("Success", "SMS configuration deleted successfully!", "success", 4000);
+                setGridData(prev => prev.filter(item => item.configId !== id));
+            } else {
+                showMessage("Error", "Failed to delete configuration", "error", 4000);
+            }
+        } catch (error) {
+            setIsLoading(false);
+            console.error("Delete error:", error);
+        }
+    };
+
+    const loadEmailConfigurationGrid = async () => {
+        setIsLoading(true);
+        try {
+            const { success, data } = await GetDataAPI("configurations/loadAllSMSConfigurations");
+            setIsLoading(false);
+            if (success && data) {
+                const formattedUsers = data.map(item => ({
+                    id: item.configId,
+                    isDelete: true,
+                    ...item,
+                }));
+                setGridData(formattedUsers);
+            }
+        } catch (error) {
+            setIsLoading(false);
+            console.error("Load error:", error);
+        }
+    };
+
+    useEffect(() => {
+        loadEmailConfigurationGrid();
+    }, []);
+
+    return (
+        <>
+            <div style={{ height: 400, width: "100%" }}>
+                <div className='gridWhiteBox'>
+                    <Grid container>
+                        <Grid item lg={6} />
+                        <Grid item lg={6}>
+                            <div className="action_grid">
+                                <Button onClick={openNewDialog} className='comon_blue_button'>Add New</Button>
+                            </div>
+                        </Grid>
+                    </Grid>
+
+                    <Grid container>
+                        <DataGrid
+                            rows={gridData}
+                            columns={SMSConfigurationGrid(handleAction)}
+                            pageSize={5}
+                            rowsPerPageOptions={[5, 10]}
+                            pagination
+                            checkboxSelection={false}
+                            disableRowSelectionOnClick
+                            loading={isLoading}
+                            getRowId={(row) => row.configId}
+                        />
+                    </Grid>
+                </div>
+
+                <ActionDialog
+                    type={actiondialogState.type}
+                    message={actiondialogState.message}
+                    actiondialogOpenClose={actiondialogState.showHide}
+                    onSubmit={actiondialogState.onClickOk}
+                    dialogType={'staff'}
+                    onCancel={() =>
+                        setActionDialogState(prevState => ({
+                            ...prevState, showHide: false
+                        }))
+                    }
+                    onClose={() => setActionDialogState(prevState => ({
+                        ...prevState, showHide: false
+                    }))
+
+                    }
+                />
+            </div>
+
+            {openNew &&
+                <AddNew
+                    handleOpen={openNew}
+                    handleClose={closeNewDialog}
+                    handleSuccessClose={handleSuccessClose}
+                    configId={configId}
+                />
+            }
+        </>
+    );
+};
+
+export default withSnackbar(SMSConfiguration);

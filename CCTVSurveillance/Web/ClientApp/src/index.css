@@ -1,0 +1,646 @@
+body {
+    margin: 0;
+    font-family: 'Roboto', 'san-sarif', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+    font-family: 'Roboto', 'san-sarif', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+}
+
+/* For Webkit browsers (Chrome, Edge, Safari) */
+::-webkit-scrollbar {
+    width: 7px; /* Adjust scrollbar width */
+    height: 7px; /* Adjust scrollbar height */
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1; /* Track background */
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #cecece; /* Scrollbar color */
+    border-radius: 10px;
+}
+
+    ::-webkit-scrollbar-thumb:hover {
+        background: #cecece; /* Darker on hover */
+    }
+/* staff layout */
+
+.top_header {
+    background-color: white !important;
+    box-shadow: none !important;
+    color: black !important;
+    border-bottom: 1px solid #E0E0E0;
+}
+
+.top_right_nav {
+    margin-left: auto;
+}
+
+    .top_right_nav button {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        background: gainsboro;
+        border-radius: 5px;
+        padding: 4px 10px;
+        border: 0px;
+        cursor: pointer;
+    }
+
+        .top_right_nav button:hover {
+            background: #bababa;
+        }
+
+.MuiDrawer-docked .MuiDrawer-paper {
+    width: 100px;
+}
+
+.side_bar {
+    padding: 8px;
+}
+
+.sidebar_logout div {
+    display: flex;
+    align-items: center;
+    color: white;
+    line-height: 0;
+    padding: 7px;
+}
+
+.sidebar_logout .username {
+    white-space: nowrap; /* Prevents text from wrapping */
+    overflow: hidden; /* Hides the overflow */
+    text-overflow: ellipsis; /* Adds '...' at the cut-off */
+    width: 130px; /* Adjust width as needed */
+    display: block;
+}
+
+.sidebar_logout div.collapse {
+    display: unset;
+    align-items: unset;
+    color: white;
+    line-height: 0;
+    padding: 7px;
+}
+
+.sidebar_logout span {
+    cursor: pointer;
+    margin-left: auto;
+}
+
+.side_bar_container.blueTheme {
+    background-color: #095899 !important;
+}
+
+.side_bar_container {
+    background-color: #043A17;
+    height: 97vh;
+    border-radius: 8px;
+    text-align: center;
+    padding: 15px;
+}
+
+    .side_bar_container .MuiList-root .MuiListItem-root {
+        border-radius: 5px;
+        display: flex;
+        margin: 7px 0;
+        gap: 10px;
+        font-weight: 400;
+        font-size: 15px;
+    }
+
+        .side_bar_container .MuiList-root .MuiListItem-root.active {
+            background-color: white;
+            color: black;
+            border-radius: 5px;
+        }
+
+        .side_bar_container .MuiList-root .MuiListItem-root:hover {
+            background-color: white;
+            color: black;
+            border-radius: 5px;
+        }
+
+    .side_bar_container .MuiList-root a {
+        color: white;
+        text-decoration: unset;
+    }
+
+.side_bar .MuiDivider-root {
+    border-color: white;
+    margin: 8px 0px;
+}
+
+.MuiPaper-root {
+    border-right: 0px;
+    border-radius: 10px !important;
+}
+
+.main_container {
+    margin-top: 57px;
+    padding: 20px 14px !important;
+}
+
+.MuiDataGrid-root {
+    border: 0px !important;
+}
+
+.MuiDataGrid-columnSeparator {
+    display: none;
+}
+
+.logo_text {
+    font-family: "Exo 2", sans-serif !important;
+}
+
+.white_paper {
+    border: 1px solid #EDEDED;
+    padding: 10px;
+    border-radius: 15px;
+    height: 100%;
+}
+
+.c_green_grid {
+    background-color: #E8F5E9 !important;
+}
+
+    .c_green_grid h4 {
+        color: #F44336 !important;
+    }
+
+    .c_green_grid .MuiDataGrid-row--borderBottom {
+        background: transparent !important;
+        border-bottom: 1px solid #B2B2B2;
+    }
+
+    .c_green_grid .MuiDataGrid-row:nth-child(even) {
+        background: #F5F5F5;
+    }
+
+.c_blue_grid {
+    background-color: #E3F2FD;
+}
+
+    .c_blue_grid .MuiDataGrid-row--borderBottom {
+        background: transparent !important;
+        border-bottom: 1px solid #B2B2B2;
+        color: #1E88E5;
+    }
+
+    .c_blue_grid .MuiDataGrid-row:nth-child(even) {
+        background: #e2f3ff;
+    }
+
+.whitePaperHeading {
+    margin: 0;
+    padding: 3px 0px 9px 5px;
+    color: black;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+.hidden-column {
+    display: none !important;
+}
+
+.tableHeadRight .MuiDataGrid-columnHeaderTitleContainer {
+    text-align: right;
+    justify-content: end;
+}
+
+.tableHeadCenter .MuiDataGrid-columnHeaderTitleContainer {
+    text-align: center;
+    justify-content: center;
+}
+
+.tableHeadLeft .MuiDataGrid-columnHeaderTitleContainer {
+    text-align: left;
+    justify-content: start;
+}
+/* mui grid */
+.gridWhiteBox {
+    background-color: #ffffff;
+    box-shadow: 0px 1px 10px 3px #eaeaea;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+    .gridWhiteBox .MuiDataGrid-root {
+        border: 1px solid #8080801f !important;
+        padding: 5px;
+        margin: 7px 0;
+    }
+
+.MuiDataGrid-cell {
+    display: flex;
+    padding: 5px 10px !important;
+    align-items: center;
+    justify-content: left !important;
+    line-height: unset !important;
+}
+
+.filter_dropdown {
+    text-align: right;
+}
+
+    .filter_dropdown select {
+        font-size: 14px;
+        color: white;
+        background: #757575;
+        padding: 3px 6px;
+        border-radius: 5px;
+    }
+
+.cell_content p {
+    margin: 0;
+    padding: 0;
+    font-size: 13px;
+}
+
+.grid_image {
+    line-height: 0;
+}
+
+    .grid_image img {
+        border-radius: 5px;
+        width: 73px !important;
+    }
+
+.dialog_header {
+    width: 100%;
+    text-align: right;
+}
+
+.close_btn svg {
+    cursor: pointer;
+}
+
+.exe_login_left {
+    background-image: url('./assets/img/comon/exe_login_left.png');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.exective_login_form .MuiFormLabel-root {
+    color: white !important;
+}
+
+@media (max-width:750px) {
+    .exe_login_left {
+        background-image: url('./assets/img/comon/exe_login_left_mobile.jpg');
+        background-size: cover;
+        background-position: center;
+    }
+
+        .exe_login_left .logo {
+            display: none;
+        }
+
+    .exective_login_form {
+        width: 100% !important;
+    }
+}
+
+.exe_login_left .logo {
+    width: 140px;
+    position: absolute;
+    right: -66px;
+    top: 50vh;
+}
+
+.exective_login_form {
+    text-align: left;
+    color: white;
+    width: 65%;
+}
+
+    .exective_login_form .MuiFormControl-root {
+        background: #ACACAC !important;
+    }
+
+    .exective_login_form h4 {
+        text-align: left;
+        font-size: 25px;
+        margin: 0;
+        font-weight: 500;
+    }
+
+    .exective_login_form p {
+        text-align: left;
+    }
+
+    .exective_login_form button {
+        background: #191919;
+        margin-top: 10px;
+        text-transform: capitalize;
+        font-size: 16px;
+        font-weight: 500;
+    }
+
+.login-right {
+    background-image: url('./assets/img/comon/login_image.jpg');
+    background-size: cover;
+}
+
+.login_form {
+    margin: 6px 0px;
+}
+
+    .login_form .MuiFormControl-root {
+        margin: 6px 0;
+    }
+
+.action_grid {
+    display: flex;
+    justify-content: right;
+    gap: 8px;
+}
+
+.searchField .MuiFormControl-root {
+    margin: 0;
+}
+
+.searchField input {
+    padding: 9px 16px;
+}
+
+.staffActionDialog button.MuiButton-containedPrimary {
+    background-color: #043A17;
+}
+
+.staffActionDialog button.MuiButton-outlinedPrimary {
+    color: #043a17;
+    border: 1px solid #043a17;
+}
+
+.staffActionDialog .MuiDialogTitle-root {
+    text-align: center;
+    justify-content: center;
+}
+
+    .staffActionDialog .MuiDialogTitle-root svg {
+        color: #043a17;
+    }
+
+.Mui-error {
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+.MuiDialogTitle-root {
+    background: #eee !important;
+}
+
+label {
+    font-size: 14px;
+}
+
+.MuiDialogTitle-root {
+    background: #eee !important;
+    padding: 13px 25px !important;
+}
+
+.MuiDialogContent-root {
+    padding: 12px 25px !important;
+}
+
+.MuiDialogActions-root {
+    background: #f8f8f8;
+}
+
+.action_grid .comon_blue_button {
+    padding: 8px 22px !important;
+}
+
+.comon_blue_button {
+    background-color: #095899 !important;
+    color: white !important;
+    padding: 5px 16px !important;
+    text-transform: capitalize !important;
+}
+
+.comon_green_button {
+    background-color: #043A17 !important;
+    color: white !important;
+    padding: 5px 16px !important;
+    text-transform: capitalize !important;
+}
+
+.dialog_blue_button {
+    background-color: #095899 !important;
+    color: white !important;
+    padding: 5px 16px !important;
+    text-transform: capitalize !important;
+}
+
+.dialog_green_button {
+    background-color: #043A17 !important;
+    color: white !important;
+    padding: 7px 35px !important;
+    text-transform: capitalize !important;
+}
+
+.dialog_blue_outline_button {
+    border: 1px solid #095899 !important;
+    color: #095899 !important;
+    padding: 7px 35px;
+    text-transform: capitalize !important;
+}
+
+.dialog_green_outline_button {
+    color: #043a17 !important;
+    border: 1px solid #043a17 !important;
+    padding: 7px 35px;
+    text-transform: capitalize !important;
+}
+
+.actionDialogFooter {
+    text-align: center;
+    padding-bottom: 14px;
+    display: flex;
+    justify-content: center;
+    gap: 27px;
+}
+
+    .actionDialogFooter button {
+        text-transform: capitalize;
+        padding: 7px 35px;
+    }
+
+.actionDialog_content {
+    text-align: center;
+    line-height: 2;
+}
+
+    .actionDialog_content h2 {
+        margin: 0;
+    }
+
+.change_password_dialog .MuiPaper-root {
+    max-width: 400px;
+    padding: 10px;
+}
+
+.face_behavior {
+    box-shadow: 0px 2px 16px 0px #0E1E2552;
+    background-color: white;
+    padding: 15px;
+    border-top-right-radius: 0;
+    border-top-left-radius: 0;
+    border-bottom-right-radius: 15px;
+    border-bottom-left-radius: 15px;
+}
+
+    .face_behavior h3 {
+        padding: 0;
+        margin: 3px 0 10px 0;
+    }
+
+.face_behavior_box {
+    padding: 8px 8px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    border-bottom: 1px solid #e9e9e9;
+}
+
+    .face_behavior_box img {
+        max-width: 70px;
+        border-radius: 10px;
+    }
+
+    .face_behavior_box p {
+        margin: 2px 0;
+    }
+
+.face_behavior_info {
+    width: 100%;
+}
+
+    .face_behavior_info p {
+        padding: 0px 5px;
+        margin-right: 20px;
+    }
+
+.MuiFormLabel-root {
+    font-size: 15px !important;
+    color: rgba(0, 0, 0, 0.87) !important;
+}
+
+.MuiFormLabel-asterisk {
+    color: #d80000;
+}
+
+.no_event_placeholder {
+    text-align: center;
+}
+
+    .no_event_placeholder img {
+        max-width: 230px;
+    }
+
+    .no_event_placeholder h3 {
+        color: #363636;
+        font-size: 18px;
+    }
+
+.filter_box {
+    display: flex;
+    gap: 5px;
+}
+
+.filter_item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 7px 12px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+    .filter_item input {
+        display: none; /* Hides the default checkbox */
+    }
+
+    .filter_item.selected {
+        border-color: #007bff;
+        background: #e5e5e5;
+    }
+
+.check_icon {
+    color: #007bff;
+    font-size: 24px;
+}
+
+.MuiSnackbar-root {
+    z-index: 300000 !important;
+}
+
+/* Sidebar expanded item styling */
+.sidebar-main-item.expanded {
+    background-color: white !important;
+    color: black !important;
+}
+
+.sidebar-main-item.expanded span,
+.sidebar-main-item.expanded svg {
+    color: black !important;
+}
+
+/* Ensure consistency on hover too */
+.sidebar-main-item.expanded:hover {
+    background-color: white !important;
+    color: black !important;
+}
+
+.sidebar-main-item.expanded:hover svg {
+    color: black !important;
+
+}
+
+/* Sidebar item hover style: force white bg + black text/icon for all */
+.sidebar-main-item:hover {
+    background-color: white !important;
+}
+
+.sidebar-main-item:hover span,
+.sidebar-main-item:hover svg {
+    color: black !important;
+}
+
+
+
+@keyframes blinkZoom {
+    0% {
+        transform: scale(1);
+        opacity: 1;
+    }
+
+    50% {
+        transform: scale(1.4);
+        opacity: 1;
+    }
+    /* Slightly enlarges */
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.blinkNotification {
+    color: red;
+    font-size: 25px;
+    animation: blinkZoom 1s infinite;
+    display: inline-block; /* Ensures the icon doesn't shift */
+}
+

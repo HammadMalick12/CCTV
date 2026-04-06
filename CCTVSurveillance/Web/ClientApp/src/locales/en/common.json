@@ -1,0 +1,108 @@
+{
+  "titles": {
+    "dashboard": "Dashboard",
+    "alertHistory": "Alert History",
+    "eventSummary": "Event Summary",
+    "camera": "Camera",
+    "userManagement": "User Management",
+    "roleManagement": "Role Management",
+    "configurations": "Configurations",
+    "emailConfiguration": "Email",
+    "sMSConfiguration": "SMS",
+    "brandingConfiguration": "Branding",
+    "userActivityHistory": "Activity Logs",
+    "default": "Default Title"
+  },
+  "buttons": {
+    "updateProfile": "Update Profile",
+    "changePassword": "Change Password",
+    "cancel": "Cancel",
+    "save": "Save",
+    "update": "Update",
+    "confirm": "Confirm",
+    "submit": "Submit",
+    "ok": "Ok",
+    "addNew": "Add New",
+    "logOut": "Logout",
+    "export": "Export"
+
+  },
+  "tooltips": {
+    "driveFull": "Drive is full! Please clean your drive.",
+    "edit": "Edit",
+    "delete": "Delete",
+    "viewEvent": "View Event",
+    "viewAlert": "View Alert",
+    "notifications": "Notifications",
+    "noNotifications": "No Notifications"
+  },
+  "labels": {
+    "actions": "Actions",
+    "status": "Status",
+    "confirmation": "Confirmation",
+    "isDefault": "Default",
+    "isActive": "Status",
+    "yesLabel": "Yes",
+    "noLabel": "No",
+    "activeLabel": "Active",
+    "inactiveLabel": "In Active",
+    "logoAlt": "Logo",
+    "notAvailable": "N/A",
+    "noDescription": "No Description",
+    "noDate": "No Date",
+    "location": "Location",
+    "unknown": "Unknown",
+    "unknownLocation": "Unknown Location",
+    "success": "Success",
+    "error": "Error",
+    "basicInformation": "Basic Information",
+    "dateTime": "Date & Time",
+    "loading": "Loading ...",
+    "online": "Online",
+    "offline": "Offline",
+    "days": "Days",
+    "alertCount": "Alert Count"
+
+  },
+  "messages": {
+    "comeBackSoon": "Come back soon!",
+    "logoutConfirm": "Are you sure you want to logout?",
+    "deleteConfirm": "Are you sure you want to delete this record?",
+
+    "userRecordUpdatedSuccessfully": "User record updated successfully.",
+    "userCreatedCheckEmail": "User created successfully, please check your email for further details.",
+    "userAlreadyExists": "A user with the provided email already exists.",
+    "failedToCreateUser": "Failed to create user, please contact support.",
+    "failedToUpdateUser": "Failed to update user, please contact support.",
+    "userDeletedSuccessfully": "User deleted successfully.",
+    "userDeleteFailed": "Failed to delete user.",
+    "userNotFound": "User not found.",
+
+    "recordDeleted": "Record deleted successfully.",
+    "recordUpdated": "Record updated successfully.",
+    "recordAdded": "Record saved successfully.",
+    "recordDeletedFailed": "Failed to delete record, please try again or contact support.",
+    "exportError": "Export failed.",
+    "fetchError": "Failed to fetch record.",
+    "noRecords": "No records exist",
+
+    "roleDeletedSuccessfully": "Role deleted successfully.",
+    "roleAssignedToUserCannotBeDeleted": "This role is assigned to users and cannot be deleted.",
+    "roleNotFound": "Role not found.",
+    "invalidUser": "Invalid user details.",
+    "unexpectedError": "Something went wrong. Please try again or contact to support.",
+
+    "passwordChangedSuccessfully": "Password changed successfully.",
+    "passwordChangeFailed": "Failed to change password.",
+    "passwordChangeError": "An error occurred while changing the password."
+  },
+  "daysLabels": [ "Fri", "Sat", "Sun", "Mon", "Tue", "Wed", "Thu" ],
+  "eventLabels": {
+    "Motion": "Motion",
+    "Unauthorized Person": "Unauthorized Person",
+    "Line": "Line",
+    "Intrusion": "Intrusion"
+  }
+
+
+}

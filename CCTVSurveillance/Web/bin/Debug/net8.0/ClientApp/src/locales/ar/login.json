@@ -1,0 +1,31 @@
+{
+  "email": "البريد الإلكتروني",
+  "enterYourEmail": "أدخل بريدك الإلكتروني",
+  "emailRequired": "البريد الإلكتروني مطلوب.",
+  "invalidEmail": "صيغة البريد الإلكتروني غير صحيحة.",
+  "password": "كلمة المرور",
+  "enterYourPassword": "أدخل كلمة المرور",
+  "passwordRequired": "كلمة المرور مطلوبة.",
+  "passwordMinLength": "يجب أن تكون كلمة المرور 6 أحرف على الأقل.",
+  "select_language": "اختر اللغة",
+  "login": "تسجيل الدخول",
+  "invalidCredentials": "بيانات الاعتماد المقدمة غير صحيحة.",
+  "emailNotConfirmed": "بريدك الإلكتروني غير مؤكد. يرجى الاتصال بالدعم.",
+  "accountNotActive": "حسابك غير نشط. يرجى الاتصال بالدعم.",
+  "accountLocked": "تم قفل حسابك. يرجى الاتصال بالمسؤول.",
+  "defaultError": "فشل تسجيل الدخول. يرجى الاتصال بالمسؤول.",
+  "loading": "جارٍ التحميل...",
+
+
+  "latestAlerts": "أحدث التنبيهات",
+  "eventsMonitored": "الأحداث المراقبة",
+  "activeUsers": "المستخدمون النشطون",
+  "activeCameras": "الكاميرات النشطة",
+  "offlineCameras": "الكاميرات غير المتصلة",
+  "alertsHistory": "سجل التنبيهات",
+  "latestEvents": "أحدث الأحداث",
+  "listViewOfAlerts": "عرض قائمة التنبيهات",
+  "activeSurveillanceStaff": "فريق المراقبة النشط",
+  "loginLogoutHistory": "سجل تسجيل الدخول والخروج",
+  "viewAll": "عرض الكل"
+}

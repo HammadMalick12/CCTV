@@ -1,0 +1,38 @@
+{
+  "todayAlerts": "Today Alerts",
+  "todayEvents": "Today Events",
+  "activeUsers": "Active Users",
+  "activeCameras": "Active Cameras",
+  "offlineCameras": "Offline Cameras",
+
+  "alertsHistoryChart": "Alerts History",
+  "latestEvents": "Latest Events",
+  "latestAlerts": "Latest Alerts",
+  "activeStaff": "Active Users",
+  "sessionHistory": "Session History",
+  "viewAll": "View All",
+  "eventsHistory": "Events History",
+  "loadingData": "Loading data...",
+  "failedToFetchData": "Failed to fetch data. Please try again.",
+  "daysOption": {
+    "7": "7 Days",
+    "14": "14 Days",
+    "30": "30 Days",
+    "60": "60 Days"
+  },
+  "latestAlertsGrid": {
+    "alertType": "Alert Type",
+    "date": "Date",
+    "location": "Location"
+  },
+  "loginHistoryGrid": {
+    "name": "Name",
+    "loginTime": "Login Time",
+    "lotoutTime": "Logout Time"
+  },
+  "userSessionGrid": {
+    "name": "Name",
+    "role": "Role",
+    "emailAddress": "Email Address"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "columns": {
+    "emailFrom": "البريد المرسل",
+    "smtpHost": "مضيف SMTP",
+    "smtpPort": "منفذ SMTP",
+    "smtpUser": "مستخدم SMTP",
+    "adminEmail": "البريد الإداري",
+    "configEmail": "البريد المهيأ",
+    "sendEmailEnable": "تمكين إرسال البريد الإلكتروني"
+  },
+  "titles": {
+    "addEmailConfig": "ای میل کنفیگریشن شامل کریں",
+    "updateEmailConfig": "ای میل کنفیگریشن اپ ڈیٹ کریں"
+  },
+  "labels": {
+    "emailFrom": "ای میل فروم",
+    "smtpHost": "SMTP ہوسٹ",
+    "smtpPort": "SMTP پورٹ",
+    "smtpUser": "SMTP یوزر",
+    "smtpPass": "SMTP پاس ورڈ",
+    "adminEmail": "ایڈمن ای میل",
+    "configEmail": "کنفیگریشن ای میل",
+    "enableEmailSending": "ای میل بھیجنا فعال کریں",
+    "isDefault": "ڈیفالٹ ہے",
+    "isActive": "فعال ہے"
+  },
+  "placeholders": {
+    "emailFrom": "noreply@example.com",
+    "smtpHost": "smtp.example.com",
+    "smtpPort": "587",
+    "smtpUser": "user@example.com",
+    "smtpPass": "••••••••",
+    "adminEmail": "admin@example.com",
+    "configEmail": "config@example.com"
+  },
+  "errors": {
+    "emailRequired": "ای میل فروم لازمی ہے",
+    "invalidEmail": "ای میل کا فارمیٹ غلط ہے",
+    "maxChars": "زیادہ سے زیادہ 100 حروف کی اجازت ہے",
+    "smtpHostRequired": "SMTP ہوسٹ لازمی ہے",
+    "smtpPortRequired": "SMTP پورٹ لازمی ہے",
+    "smtpUserRequired": "SMTP یوزر لازمی ہے",
+    "smtpPassRequired": "SMTP پاس ورڈ لازمی ہے"
+  }
+}

@@ -1,0 +1,5 @@
+Alert: CCTV camera [CameraName] at [Location] went offline at [Timestamp].
+
+Last seen online: [LastOnlineTime].
+
+Please check the device and restore connection promptly.

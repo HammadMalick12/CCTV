@@ -1,0 +1,46 @@
+{
+  "columns": {
+    "fullName": "الاسم",
+    "emailAddress": "البريد الإلكتروني",
+    "phoneNumber": "رقم الهاتف",
+    "cnic": "رقم الهوية",
+    "serviceNumber": "رقم الخدمة",
+    "roleName": "الدور"
+  },
+  "dialog": {
+    "addTitle": "إضافة مستخدم",
+    "updateTitle": "تحديث المستخدم"
+  },
+  "fields": {
+    "firstName": "الاسم الأول",
+    "lastName": "اسم العائلة",
+    "emailAddress": "عنوان البريد الإلكتروني",
+    "serviceNumber": "رقم الخدمة",
+    "phone": "رقم الهاتف",
+    "cnic": "رقم الهوية",
+    "role": "دور المستخدم"
+  },
+  "placeholders": {
+    "firstName": "أدخل الاسم الأول",
+    "lastName": "أدخل اسم العائلة",
+    "emailAddress": "مثال: user@example.com",
+    "serviceNumber": "أدخل رقم الخدمة",
+    "phone": "+92 XXX-XXXXXXX",
+    "cnic": "XXXXX-XXXXXXX-X",
+    "selectRole": "اختر الدور"
+  },
+  "checkboxes": {
+    "enableNotifications": "تفعيل الإشعارات",
+    "isActive": "نشط"
+  },
+  "errors": {
+    "firstName": "الاسم الأول مطلوب",
+    "lastName": "اسم العائلة مطلوب",
+    "emailRequired": "البريد الإلكتروني مطلوب",
+    "emailInvalid": "صيغة البريد الإلكتروني غير صحيحة",
+    "phone": "رقم الهاتف مطلوب",
+    "cnic": "رقم الهوية مطلوب",
+    "serviceNumber": "رقم الخدمة مطلوب",
+    "roleId": "اختيار الدور مطلوب"
+  }
+}

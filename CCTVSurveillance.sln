@@ -1,0 +1,145 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34607.119
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Application", "Application", "{0F174A3D-05A3-42AC-9D0E-26B902CDC869}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Bussiness", "Bussiness", "{3646DA72-60FF-4753-ADCA-593B3575A02B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Data", "Data", "{DF637D99-7862-450E-A95E-61ADE2727A33}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrastructure", "Infrastructure", "{BEADEFAA-AB73-4347-AC19-268EBA9EA62A}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DTO", "DTO\DTO.csproj", "{6101EE58-15AB-4C39-BDE8-F8E4E2270A0D}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Services", "Services\Services.csproj", "{49B065A8-C172-4ACC-AC2F-4442BC7DD689}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Entities", "Entities\Entities.csproj", "{1DA1ADC7-E7F8-4A04-AD3B-EE2287DAD317}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DAO", "DAO\DAO.csproj", "{E8F2548B-A9A6-44C1-8655-E44F032C6C6E}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Common", "Common\Common.csproj", "{06D14495-75FC-4803-9976-705CFC0CFF31}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DependencyResolution", "DependencyResolution\DependencyResolution.csproj", "{55BE1957-1462-4384-9CE3-6EF62CEC524F}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Logging", "Logging\Logging.csproj", "{52846E61-5712-4471-9AF8-E54EE4098122}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ORM", "ORM\ORM.csproj", "{7B056CDE-5C97-4E62-B36A-7FE16137A904}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CCTVSurveillance.Server", "CCTVSurveillance\CCTVSurveillance.Server\CCTVSurveillance.Server.csproj", "{33662939-03D9-4EA9-96E1-EE3DA577C8A9}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Web", "CCTVSurveillance\Web\Web.csproj", "{D1C70B2E-6F3D-4CB5-9E25-3ED3090B4A70}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6101EE58-15AB-4C39-BDE8-F8E4E2270A0D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6101EE58-15AB-4C39-BDE8-F8E4E2270A0D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6101EE58-15AB-4C39-BDE8-F8E4E2270A0D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6101EE58-15AB-4C39-BDE8-F8E4E2270A0D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{49B065A8-C172-4ACC-AC2F-4442BC7DD689}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{49B065A8-C172-4ACC-AC2F-4442BC7DD689}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{49B065A8-C172-4ACC-AC2F-4442BC7DD689}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{49B065A8-C172-4ACC-AC2F-4442BC7DD689}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1DA1ADC7-E7F8-4A04-AD3B-EE2287DAD317}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1DA1ADC7-E7F8-4A04-AD3B-EE2287DAD317}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1DA1ADC7-E7F8-4A04-AD3B-EE2287DAD317}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1DA1ADC7-E7F8-4A04-AD3B-EE2287DAD317}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E8F2548B-A9A6-44C1-8655-E44F032C6C6E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E8F2548B-A9A6-44C1-8655-E44F032C6C6E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E8F2548B-A9A6-44C1-8655-E44F032C6C6E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E8F2548B-A9A6-44C1-8655-E44F032C6C6E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{06D14495-75FC-4803-9976-705CFC0CFF31}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{06D14495-75FC-4803-9976-705CFC0CFF31}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{06D14495-75FC-4803-9976-705CFC0CFF31}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{06D14495-75FC-4803-9976-705CFC0CFF31}.Release|Any CPU.Build.0 = Release|Any CPU
+		{55BE1957-1462-4384-9CE3-6EF62CEC524F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{55BE1957-1462-4384-9CE3-6EF62CEC524F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{55BE1957-1462-4384-9CE3-6EF62CEC524F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{55BE1957-1462-4384-9CE3-6EF62CEC524F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{52846E61-5712-4471-9AF8-E54EE4098122}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{52846E61-5712-4471-9AF8-E54EE4098122}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{52846E61-5712-4471-9AF8-E54EE4098122}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{52846E61-5712-4471-9AF8-E54EE4098122}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7B056CDE-5C97-4E62-B36A-7FE16137A904}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7B056CDE-5C97-4E62-B36A-7FE16137A904}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7B056CDE-5C97-4E62-B36A-7FE16137A904}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7B056CDE-5C97-4E62-B36A-7FE16137A904}.Release|Any CPU.Build.0 = Release|Any CPU
+		{33662939-03D9-4EA9-96E1-EE3DA577C8A9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{33662939-03D9-4EA9-96E1-EE3DA577C8A9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{33662939-03D9-4EA9-96E1-EE3DA577C8A9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{33662939-03D9-4EA9-96E1-EE3DA577C8A9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D1C70B2E-6F3D-4CB5-9E25-3ED3090B4A70}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D1C70B2E-6F3D-4CB5-9E25-3ED3090B4A70}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D1C70B2E-6F3D-4CB5-9E25-3ED3090B4A70}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D1C70B2E-6F3D-4CB5-9E25-3ED3090B4A70}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{6101EE58-15AB-4C39-BDE8-F8E4E2270A0D} = {3646DA72-60FF-4753-ADCA-593B3575A02B}
+		{49B065A8-C172-4ACC-AC2F-4442BC7DD689} = {3646DA72-60FF-4753-ADCA-593B3575A02B}
+		{1DA1ADC7-E7F8-4A04-AD3B-EE2287DAD317} = {DF637D99-7862-450E-A95E-61ADE2727A33}
+		{E8F2548B-A9A6-44C1-8655-E44F032C6C6E} = {DF637D99-7862-450E-A95E-61ADE2727A33}
+		{06D14495-75FC-4803-9976-705CFC0CFF31} = {BEADEFAA-AB73-4347-AC19-268EBA9EA62A}
+		{55BE1957-1462-4384-9CE3-6EF62CEC524F} = {BEADEFAA-AB73-4347-AC19-268EBA9EA62A}
+		{52846E61-5712-4471-9AF8-E54EE4098122} = {BEADEFAA-AB73-4347-AC19-268EBA9EA62A}
+		{7B056CDE-5C97-4E62-B36A-7FE16137A904} = {BEADEFAA-AB73-4347-AC19-268EBA9EA62A}
+		{33662939-03D9-4EA9-96E1-EE3DA577C8A9} = {0F174A3D-05A3-42AC-9D0E-26B902CDC869}
+		{D1C70B2E-6F3D-4CB5-9E25-3ED3090B4A70} = {0F174A3D-05A3-42AC-9D0E-26B902CDC869}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {05A52BCA-7E97-4EAD-A2FA-224741531089}
+	EndGlobalSection
+	GlobalSection(TeamFoundationVersionControl) = preSolution
+		SccNumberOfProjects = 11
+		SccEnterpriseProvider = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
+		SccTeamFoundationServer = https://dev.azure.com/a1global
+		SccLocalPath0 = .
+		SccProjectUniqueName1 = CCTVSurveillance\\CCTVSurveillance.Server\\CCTVSurveillance.Server.csproj
+		SccProjectTopLevelParentUniqueName1 = CCTVSurveillance.sln
+		SccProjectName1 = CCTVSurveillance/CCTVSurveillance.Server
+		SccLocalPath1 = CCTVSurveillance\\CCTVSurveillance.Server
+		SccProjectUniqueName2 = CCTVSurveillance\\Web\\Web.csproj
+		SccProjectTopLevelParentUniqueName2 = CCTVSurveillance.sln
+		SccProjectName2 = CCTVSurveillance/Web
+		SccLocalPath2 = CCTVSurveillance\\Web
+		SccProjectUniqueName3 = Common\\Common.csproj
+		SccProjectTopLevelParentUniqueName3 = CCTVSurveillance.sln
+		SccProjectName3 = Common
+		SccLocalPath3 = Common
+		SccProjectUniqueName4 = DAO\\DAO.csproj
+		SccProjectTopLevelParentUniqueName4 = CCTVSurveillance.sln
+		SccProjectName4 = DAO
+		SccLocalPath4 = DAO
+		SccProjectUniqueName5 = DependencyResolution\\DependencyResolution.csproj
+		SccProjectTopLevelParentUniqueName5 = CCTVSurveillance.sln
+		SccProjectName5 = DependencyResolution
+		SccLocalPath5 = DependencyResolution
+		SccProjectUniqueName6 = DTO\\DTO.csproj
+		SccProjectTopLevelParentUniqueName6 = CCTVSurveillance.sln
+		SccProjectName6 = DTO
+		SccLocalPath6 = DTO
+		SccProjectUniqueName7 = Entities\\Entities.csproj
+		SccProjectTopLevelParentUniqueName7 = CCTVSurveillance.sln
+		SccProjectName7 = Entities
+		SccLocalPath7 = Entities
+		SccProjectUniqueName8 = Logging\\Logging.csproj
+		SccProjectTopLevelParentUniqueName8 = CCTVSurveillance.sln
+		SccProjectName8 = Logging
+		SccLocalPath8 = Logging
+		SccProjectUniqueName9 = ORM\\ORM.csproj
+		SccProjectTopLevelParentUniqueName9 = CCTVSurveillance.sln
+		SccProjectName9 = ORM
+		SccLocalPath9 = ORM
+		SccProjectUniqueName10 = Services\\Services.csproj
+		SccProjectTopLevelParentUniqueName10 = CCTVSurveillance.sln
+		SccProjectName10 = Services
+		SccLocalPath10 = Services
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,21 @@
+{
+  "roleName": "کردار کا نام",
+  "roleDescription": "کردار کی وضاحت",
+  "permissions": "اجازتیں",
+  "titles": {
+    "addRole": "نیا کردار شامل کریں",
+    "updateRole": "کردار اپ ڈیٹ کریں"
+  },
+  "labels": {
+    "roleName": "کردار کا نام",
+    "description": "تفصیل",
+    "landingPage": "لینڈنگ صفحہ",
+    "isActive": "کیا فعال ہے",
+    "permissions": "اجازتیں"
+  },
+  "errors": {
+    "roleNameRequired": "کردار کا نام ضروری ہے",
+    "landingPageRequired": "لینڈنگ صفحہ ضروری ہے",
+    "landingPageMustBeIncluded": "منتخب کردہ لینڈنگ صفحہ تفویض کردہ اجازتوں میں شامل ہونا چاہیے"
+  }
+}

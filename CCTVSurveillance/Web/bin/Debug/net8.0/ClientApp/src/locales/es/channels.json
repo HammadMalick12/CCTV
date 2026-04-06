@@ -1,0 +1,11 @@
+{
+  "columns": {
+    "cameraName": "Nombre de la cámara",
+    "ipAddress": "Dirección IP",
+    "protocol": "Protocolo"
+  },
+  "status": {
+    "online": "En línea",
+    "offline": "Desconectado"
+  }
+}

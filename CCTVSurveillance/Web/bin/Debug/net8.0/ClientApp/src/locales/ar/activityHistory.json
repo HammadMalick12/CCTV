@@ -1,0 +1,9 @@
+{
+  "searchPlaceholder": "ابحث في السجلات...",
+  "columns": {
+    "entityName": "اسم المستخدم",
+    "area": "المنطقة",
+    "activity": "النشاط",
+    "details": "التفاصيل"
+  }
+}

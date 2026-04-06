@@ -1,0 +1,10 @@
+{
+  "searchPlaceholder": "Search logs...",
+  "columns": {
+    "entityName": "User Name",
+    "area": "Area",
+    "activity": "Activity",
+    "details": "Details"
+  }
+
+}

@@ -1,0 +1,21 @@
+{
+  "roleName": "اسم الدور",
+  "roleDescription": "وصف الدور",
+  "permissions": "الأذونات",
+  "titles": {
+    "addRole": "إضافة دور",
+    "updateRole": "تحديث الدور"
+  },
+  "labels": {
+    "roleName": "اسم الدور",
+    "description": "الوصف",
+    "landingPage": "صفحة الهبوط",
+    "isActive": "نشط",
+    "permissions": "الأذونات"
+  },
+  "errors": {
+    "roleNameRequired": "اسم الدور مطلوب",
+    "landingPageRequired": "صفحة الهبوط مطلوبة",
+    "landingPageMustBeIncluded": "يجب أن تكون صفحة الهبوط المختارة مضمنة في الأذونات المخصصة"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Event Summary",
+  "searchPlaceholder": "Search events...",
+  "export": "Export",
+  "exportError": "Export failed",
+  "fetchError": "Failed to fetch events",
+  "columns": {
+    "image": "Image",
+    "alertImage": "Alert Image",
+    "eventDate": "Event Date",
+    "location": "Location",
+    "eventType": "Event Type",
+    "eventDescription": "Event Description",
+    "action": "Action",
+    "viewEvent": "View Event",
+    "color": "Color",
+    "unknownCamera": "Unknown Camera",
+    "noDate": "No Date"
+  }
+}

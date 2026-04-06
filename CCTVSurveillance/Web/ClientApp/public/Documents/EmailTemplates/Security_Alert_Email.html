@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Security Alert</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f1f3f6;
+            margin: 0;
+            padding: 20px;
+        }
+
+        table {
+            background-color: #ffffff;
+            max-width: 600px;
+            width: 100%;
+            margin: 0 auto;
+            border-collapse: collapse;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .header {
+            background-color: #1f2e4d;
+            color: #ffffff;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+            .header h2 {
+                margin: 0;
+                font-size: 26px;
+                font-weight: 500;
+            }
+
+        td {
+            padding: 24px;
+        }
+
+        p {
+            color: #333333;
+            font-size: 15px;
+            line-height: 1.6;
+            margin: 16px 0;
+        }
+
+        .alert-details {
+            background-color: #fff8e1;
+            padding: 18px;
+            margin: 20px 0;
+            border-left: 5px solid #ff9800;
+            border-radius: 4px;
+            font-size: 14px;
+            color: #444444;
+        }
+
+        .footer {
+            text-align: center;
+            font-size: 13px;
+            color: #999999;
+            padding: 16px;
+            background-color: #f5f5f5;
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <!-- Header -->
+        <tr>
+            <td class="header">
+                <h2>Security Alert</h2>
+            </td>
+        </tr>
+
+        <!-- Body -->
+        <tr>
+            <td>
+                <p>Dear <strong>[RecipientName]</strong>,</p>
+
+                <p>An alert has been triggered in the CCTV Surveillance System due to the detection of the following activity:</p>
+
+                <div class="alert-details">
+                    <p><strong>Event Type:</strong> [EventType]</p>
+                    <p><strong>Date/Time:</strong> [EventDate]</p>
+                    <p><strong>Location:</strong> [EventLocation]</p>
+                    <p><strong>Location:</strong> [DeviceName]</p>
+                    <p><strong>Description:</strong> [EventDescription]</p>
+                </div>
+
+                <p>Please review the related footage immediately and take any necessary action. You may access the live feed or recorded video for further investigation.</p>
+
+                <p>Thank you,<br />CCTV Surveillance Team</p>
+            </td>
+        </tr>
+
+        <!-- Footer -->
+        <tr>
+            <td class="footer">
+                &copy; [CurrentYear] A1Global Technologies. All rights reserved.
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

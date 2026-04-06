@@ -1,0 +1,31 @@
+{
+  "email": "ای میل",
+  "enterYourEmail": "اپنا ای میل درج کریں",
+  "emailRequired": "ای میل درکار ہے۔",
+  "invalidEmail": "ای میل فارمیٹ درست نہیں ہے۔",
+  "password": "پاس ورڈ",
+  "enterYourPassword": "اپنا پاس ورڈ درج کریں",
+  "passwordRequired": "پاس ورڈ درکار ہے۔",
+  "passwordMinLength": "پاس ورڈ کم از کم 6 حروف کا ہونا چاہیے۔",
+  "select_language": "زبان منتخب کریں",
+  "login": "لاگ ان",
+  "invalidCredentials": "مہیا کردہ اسناد غلط ہیں۔",
+  "emailNotConfirmed": "آپ کا ای میل تصدیق شدہ نہیں ہے۔ براہ کرم سپورٹ سے رابطہ کریں۔",
+  "accountNotActive": "آپ کا اکاؤنٹ فعال نہیں ہے۔ براہ کرم سپورٹ سے رابطہ کریں۔",
+  "accountLocked": "آپ کا اکاؤنٹ لاک کر دیا گیا ہے۔ براہ کرم ایڈمنسٹریٹر سے رابطہ کریں۔",
+  "defaultError": "لاگ ان ناکام رہا۔ براہ کرم ایڈمنسٹریٹر سے رابطہ کریں۔",
+  "loading": "لوڈ ہو رہا ہے...",
+
+
+  "latestAlerts": "تازہ ترین الرٹس",
+  "eventsMonitored": "مانیٹر کیے گئے ایونٹس",
+  "activeUsers": "فعال صارفین",
+  "activeCameras": "فعال کیمرے",
+  "offlineCameras": "غیر فعال کیمرے",
+  "alertsHistory": "الرٹس کی ہسٹری",
+  "latestEvents": "تازہ ترین ایونٹس",
+  "listViewOfAlerts": "الرٹس کی فہرست",
+  "activeSurveillanceStaff": "فعال نگرانی عملہ",
+  "loginLogoutHistory": "لاگ ان / لاگ آؤٹ ہسٹری",
+  "viewAll": "تمام دیکھیں"
+}

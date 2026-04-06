@@ -1,0 +1,48 @@
+{
+  "todayAlerts": "آج کے الرٹس",
+  "todayEvents": "آج کے ایونٹس",
+  "activeUsers": "فعال صارفین",
+  "activeCameras": "فعال کیمرے",
+  "offlineCameras": "آف لائن کیمرے",
+
+  "alertsHistoryChart": "الرٹس کی ہسٹری",
+  "latestEvents": "تازہ ترین ایونٹس",
+  "latestAlerts": "تازہ ترین الرٹس",
+  "activeStaff": "فعال صارفین",
+  "sessionHistory": "سیشن ہسٹری",
+  "viewAll": "سب دیکھیں",
+  "eventsHistory": "ایونٹس کی ہسٹری",
+  "loadingData": "ڈیٹا لوڈ ہو رہا ہے...",
+  "failedToFetchData": "ڈیٹا لانے میں ناکامی۔ دوبارہ کوشش کریں۔",
+  "daysOption": {
+    "7": "7 دن",
+    "14": "14 دن",
+    "30": "30 دن",
+    "60": "60 دن"
+  },
+  "latestAlertsGrid": {
+    "alertType": "الرٹ کی قسم",
+    "date": "تاریخ",
+    "location": "مقام"
+  },
+  "loginHistoryGrid": {
+    "name": "نام",
+    "loginTime": "لاگ اِن کا وقت",
+    "lotoutTime": "لاگ آؤٹ کا وقت"
+  },
+  "userSessionGrid": {
+    "name": "نام",
+    "role": "کردار",
+    "emailAddress": "ای میل پتہ"
+  },
+  "daysLabels": [ "Fri", "Sat", "Sun", "Mon", "Tue", "Wed", "Thu" ],
+  "chartLabels": {
+    "motion": "Motion",
+    "unauthorizedPerson": "Unauthorized Person",
+    "line": "Line",
+    "intrusion": "Intrusion"
+  }
+
+
+
+}

@@ -1,0 +1,774 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\CCTVSurveillance\\CCTVSurveillance.Server\\CCTVSurveillance.Server.csproj": {}
+  },
+  "projects": {
+    "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\CCTVSurveillance\\CCTVSurveillance.Server\\CCTVSurveillance.Server.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\CCTVSurveillance\\CCTVSurveillance.Server\\CCTVSurveillance.Server.csproj",
+        "projectName": "CCTVSurveillance.Server",
+        "projectPath": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\CCTVSurveillance\\CCTVSurveillance.Server\\CCTVSurveillance.Server.csproj",
+        "packagesPath": "C:\\Users\\atl\\.nuget\\packages\\",
+        "outputPath": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\CCTVSurveillance\\CCTVSurveillance.Server\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\atl\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://www.nuget.org/api/v2/": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\Common\\Common.csproj": {
+                "projectPath": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\Common\\Common.csproj"
+              },
+              "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\DAO\\DAO.csproj": {
+                "projectPath": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\DAO\\DAO.csproj"
+              },
+              "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\DependencyResolution\\DependencyResolution.csproj": {
+                "projectPath": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\DependencyResolution\\DependencyResolution.csproj"
+              },
+              "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\DTO\\DTO.csproj": {
+                "projectPath": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\DTO\\DTO.csproj"
+              },
+              "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\Entities\\Entities.csproj": {
+                "projectPath": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\Entities\\Entities.csproj"
+              },
+              "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\Logging\\Logging.csproj": {
+                "projectPath": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\Logging\\Logging.csproj"
+              },
+              "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\Services\\Services.csproj": {
+                "projectPath": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\Services\\Services.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.AspNetCore.SpaProxy": {
+              "target": "Package",
+              "version": "[10.0.5, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.4.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.303/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\Common\\Common.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\Common\\Common.csproj",
+        "projectName": "Common",
+        "projectPath": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\Common\\Common.csproj",
+        "packagesPath": "C:\\Users\\atl\\.nuget\\packages\\",
+        "outputPath": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\Common\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\atl\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://www.nuget.org/api/v2/": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.3, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.303/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\DAO\\DAO.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\DAO\\DAO.csproj",
+        "projectName": "DAO",
+        "projectPath": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\DAO\\DAO.csproj",
+        "packagesPath": "C:\\Users\\atl\\.nuget\\packages\\",
+        "outputPath": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\DAO\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\atl\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://www.nuget.org/api/v2/": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\DTO\\DTO.csproj": {
+                "projectPath": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\DTO\\DTO.csproj"
+              },
+              "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\Entities\\Entities.csproj": {
+                "projectPath": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\Entities\\Entities.csproj"
+              },
+              "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\ORM\\ORM.csproj": {
+                "projectPath": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\ORM\\ORM.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.303/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\DependencyResolution\\DependencyResolution.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\DependencyResolution\\DependencyResolution.csproj",
+        "projectName": "DependencyResolution",
+        "projectPath": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\DependencyResolution\\DependencyResolution.csproj",
+        "packagesPath": "C:\\Users\\atl\\.nuget\\packages\\",
+        "outputPath": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\DependencyResolution\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\atl\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://www.nuget.org/api/v2/": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\DAO\\DAO.csproj": {
+                "projectPath": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\DAO\\DAO.csproj"
+              },
+              "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\DTO\\DTO.csproj": {
+                "projectPath": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\DTO\\DTO.csproj"
+              },
+              "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\Entities\\Entities.csproj": {
+                "projectPath": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\Entities\\Entities.csproj"
+              },
+              "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\Logging\\Logging.csproj": {
+                "projectPath": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\Logging\\Logging.csproj"
+              },
+              "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\ORM\\ORM.csproj": {
+                "projectPath": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\ORM\\ORM.csproj"
+              },
+              "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\Services\\Services.csproj": {
+                "projectPath": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\Services\\Services.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Extensions.Configuration.Binder": {
+              "target": "Package",
+              "version": "[9.0.1, )"
+            },
+            "System.Configuration.ConfigurationManager": {
+              "target": "Package",
+              "version": "[9.0.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.303/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\DTO\\DTO.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\DTO\\DTO.csproj",
+        "projectName": "DTO",
+        "projectPath": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\DTO\\DTO.csproj",
+        "packagesPath": "C:\\Users\\atl\\.nuget\\packages\\",
+        "outputPath": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\DTO\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\atl\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://www.nuget.org/api/v2/": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\Entities\\Entities.csproj": {
+                "projectPath": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\Entities\\Entities.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "AutoMapper": {
+              "target": "Package",
+              "version": "[13.0.1, )"
+            },
+            "ClosedXML": {
+              "target": "Package",
+              "version": "[0.105.0, )"
+            },
+            "Microsoft.AspNetCore.SignalR": {
+              "target": "Package",
+              "version": "[1.2.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.303/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\Entities\\Entities.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\Entities\\Entities.csproj",
+        "projectName": "Entities",
+        "projectPath": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\Entities\\Entities.csproj",
+        "packagesPath": "C:\\Users\\atl\\.nuget\\packages\\",
+        "outputPath": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\Entities\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\atl\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://www.nuget.org/api/v2/": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Dapper.Contrib": {
+              "target": "Package",
+              "version": "[2.0.78, )"
+            },
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.3, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.303/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\Logging\\Logging.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\Logging\\Logging.csproj",
+        "projectName": "Logging",
+        "projectPath": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\Logging\\Logging.csproj",
+        "packagesPath": "C:\\Users\\atl\\.nuget\\packages\\",
+        "outputPath": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\Logging\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\atl\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://www.nuget.org/api/v2/": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "NLog": {
+              "target": "Package",
+              "version": "[5.3.4, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.303/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\ORM\\ORM.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\ORM\\ORM.csproj",
+        "projectName": "ORM",
+        "projectPath": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\ORM\\ORM.csproj",
+        "packagesPath": "C:\\Users\\atl\\.nuget\\packages\\",
+        "outputPath": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\ORM\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\atl\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://www.nuget.org/api/v2/": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\Common\\Common.csproj": {
+                "projectPath": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\Common\\Common.csproj"
+              },
+              "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\Entities\\Entities.csproj": {
+                "projectPath": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\Entities\\Entities.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Dapper": {
+              "target": "Package",
+              "version": "[2.1.35, )"
+            },
+            "Dapper.Bulk": {
+              "target": "Package",
+              "version": "[1.6.0, )"
+            },
+            "Dapper.Contrib": {
+              "target": "Package",
+              "version": "[2.0.78, )"
+            },
+            "System.Data.SqlClient": {
+              "target": "Package",
+              "version": "[4.9.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.303/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\Services\\Services.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\Services\\Services.csproj",
+        "projectName": "Services",
+        "projectPath": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\Services\\Services.csproj",
+        "packagesPath": "C:\\Users\\atl\\.nuget\\packages\\",
+        "outputPath": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\Services\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\atl\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://www.nuget.org/api/v2/": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\Common\\Common.csproj": {
+                "projectPath": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\Common\\Common.csproj"
+              },
+              "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\DAO\\DAO.csproj": {
+                "projectPath": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\DAO\\DAO.csproj"
+              },
+              "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\DTO\\DTO.csproj": {
+                "projectPath": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\DTO\\DTO.csproj"
+              },
+              "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\Entities\\Entities.csproj": {
+                "projectPath": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\Entities\\Entities.csproj"
+              },
+              "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\Logging\\Logging.csproj": {
+                "projectPath": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\Logging\\Logging.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "ClosedXML": {
+              "target": "Package",
+              "version": "[0.105.0, )"
+            },
+            "MailKit": {
+              "target": "Package",
+              "version": "[4.10.0, )"
+            },
+            "Microsoft.Extensions.Hosting": {
+              "target": "Package",
+              "version": "[9.0.1, )"
+            },
+            "MimeKit": {
+              "target": "Package",
+              "version": "[4.10.0, )"
+            },
+            "Twilio": {
+              "target": "Package",
+              "version": "[7.8.3, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.303/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

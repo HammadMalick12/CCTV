@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "t0tcPxcY5mA=",
+  "success": true,
+  "projectFilePath": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\Logging\\Logging.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\atl\\.nuget\\packages\\nlog\\5.3.4\\nlog.5.3.4.nupkg.sha512"
+  ],
+  "logs": []
+}

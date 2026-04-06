@@ -1,0 +1,46 @@
+{
+  "columns": {
+    "emailFrom": "ای میل بھیجنے والا",
+    "smtpHost": "ایس ایم ٹی پی ہوسٹ",
+    "smtpPort": "ایس ایم ٹی پی پورٹ",
+    "smtpUser": "ایس ایم ٹی پی صارف",
+    "adminEmail": "ایڈمن ای میل",
+    "configEmail": "کنفیگ ای میل",
+    "sendEmailEnable": "ای میل بھیجنا فعال ہے"
+  },
+  "titles": {
+    "addEmailConfig": "إضافة إعداد البريد الإلكتروني",
+    "updateEmailConfig": "تحديث إعداد البريد الإلكتروني"
+  },
+  "labels": {
+    "emailFrom": "البريد المرسل منه",
+    "smtpHost": "مضيف SMTP",
+    "smtpPort": "منفذ SMTP",
+    "smtpUser": "مستخدم SMTP",
+    "smtpPass": "كلمة مرور SMTP",
+    "adminEmail": "البريد الإلكتروني للمسؤول",
+    "configEmail": "البريد الإلكتروني للإعداد",
+    "enableEmailSending": "تمكين إرسال البريد الإلكتروني",
+    "isDefault": "افتراضي",
+    "isActive": "نشط"
+  },
+  "placeholders": {
+    "emailFrom": "noreply@example.com",
+    "smtpHost": "smtp.example.com",
+    "smtpPort": "587",
+    "smtpUser": "user@example.com",
+    "smtpPass": "••••••••",
+    "adminEmail": "admin@example.com",
+    "configEmail": "config@example.com"
+  },
+  "errors": {
+    "emailRequired": "البريد الإلكتروني مطلوب",
+    "invalidEmail": "تنسيق البريد الإلكتروني غير صحيح",
+    "maxChars": "الحد الأقصى 100 حرف",
+    "smtpHostRequired": "مضيف SMTP مطلوب",
+    "smtpPortRequired": "منفذ SMTP مطلوب",
+    "smtpUserRequired": "مستخدم SMTP مطلوب",
+    "smtpPassRequired": "كلمة مرور SMTP مطلوبة"
+  }
+
+}

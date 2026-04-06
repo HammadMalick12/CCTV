@@ -1,0 +1,7 @@
+{
+  "columns": {
+    "appName": "Nombre de la aplicación",
+    "brandColor": "Color de la marca",
+    "logo": "Logotipo"
+  }
+}

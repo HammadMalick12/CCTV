@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Offline Cameras Alert</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f1f3f6;
+            padding: 20px;
+            margin: 0;
+        }
+
+        table.container {
+            background-color: #ffffff;
+            max-width: 700px;
+            width: 100%;
+            margin: 0 auto;
+            border-collapse: collapse;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .header {
+            background-color: #b71c1c;
+            color: #ffffff;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+            .header h2 {
+                margin: 0;
+                font-size: 24px;
+            }
+
+        td.content {
+            padding: 24px;
+        }
+
+        p {
+            font-size: 15px;
+            color: #333;
+            line-height: 1.6;
+            margin: 16px 0;
+        }
+
+        .camera-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+            .camera-table th, .camera-table td {
+                padding: 12px;
+                border: 1px solid #ddd;
+                text-align: left;
+                font-size: 14px;
+            }
+
+            .camera-table th {
+                background-color: #f44336;
+                color: #ffffff;
+            }
+
+        .footer {
+            text-align: center;
+            font-size: 13px;
+            color: #999999;
+            padding: 16px;
+            background-color: #f5f5f5;
+        }
+    </style>
+</head>
+<body>
+    <table class="container">
+        <!-- Header -->
+        <tr>
+            <td class="header">
+                <h2>Offline Cameras Alert</h2>
+            </td>
+        </tr>
+
+        <!-- Body -->
+        <tr>
+            <td class="content">
+                <p>Dear <strong>[RecipientName]</strong>,</p>
+
+                <p>The following cameras in your CCTV Surveillance System are currently offline:</p>
+
+                <table class="camera-table">
+                    <thead>
+                        <tr>
+                            <th>Camera Name</th>
+                            <th>Location</th>
+                            <th>Last Online</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Repeat this row for each offline camera -->
+                        [CameraRows]
+                    </tbody>
+                </table>
+
+                <p>Please investigate the issue and restore connectivity as soon as possible.</p>
+
+                <p>Thank you,<br />CCTV Surveillance Team</p>
+            </td>
+        </tr>
+
+        <!-- Footer -->
+        <tr>
+            <td class="footer">
+                &copy; [CurrentYear] A1Global Technologies. All rights reserved.
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

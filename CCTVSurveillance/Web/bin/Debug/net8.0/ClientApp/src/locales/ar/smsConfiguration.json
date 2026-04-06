@@ -1,0 +1,7 @@
+{
+  "columns": {
+    "ipAddress": "عنوان IP",
+    "port": "المنفذ",
+    "sendSmsEnable": "تمكين إرسال الرسائل القصيرة"
+  }
+}

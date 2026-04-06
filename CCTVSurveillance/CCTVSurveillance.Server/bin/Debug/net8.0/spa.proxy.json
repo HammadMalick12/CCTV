@@ -1,0 +1,10 @@
+{
+"SpaProxyServer": {
+"ServerUrl": "https://localhost:5173",
+"RedirectUrl": "",
+"LaunchCommand": "",
+"WorkingDirectory": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\CCTVSurveillance\\CCTVSurveillance.Server",
+"MaxTimeoutInSeconds": "120",
+"KeepRunning": "false"
+}
+}

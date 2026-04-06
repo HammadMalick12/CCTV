@@ -1,0 +1,81 @@
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\DependencyResolution.deps.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\DependencyResolution.dll
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\DependencyResolution.pdb
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\Common.dll
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\DAO.dll
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\DTO.dll
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\Entities.dll
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\Logging.dll
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\ORM.dll
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\Services.dll
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\DAO.pdb
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\DTO.pdb
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\Entities.pdb
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\Logging.pdb
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\ORM.pdb
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\Services.pdb
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\Common.pdb
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\DependencyResolution\obj\Debug\net8.0\DependencyResolution.csproj.AssemblyReference.cache
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\DependencyResolution\obj\Debug\net8.0\DependencyResolution.GeneratedMSBuildEditorConfig.editorconfig
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\DependencyResolution\obj\Debug\net8.0\DependencyResolution.AssemblyInfoInputs.cache
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\DependencyResolution\obj\Debug\net8.0\DependencyResolution.AssemblyInfo.cs
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\DependencyResolution\obj\Debug\net8.0\DependencyResolution.csproj.CoreCompileInputs.cache
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\DependencyResolution\obj\Debug\net8.0\Dependen.4317E09B.Up2Date
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\DependencyResolution\obj\Debug\net8.0\DependencyResolution.dll
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\DependencyResolution\obj\Debug\net8.0\refint\DependencyResolution.dll
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\DependencyResolution\obj\Debug\net8.0\DependencyResolution.pdb
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\DependencyResolution\obj\Debug\net8.0\ref\DependencyResolution.dll
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\DependencyResolution.deps.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\DependencyResolution.dll
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\DependencyResolution.pdb
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\Common.dll
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\DAO.dll
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\DTO.dll
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\Entities.dll
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\Logging.dll
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\ORM.dll
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\Services.dll
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\DAO.pdb
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\DTO.pdb
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\Entities.pdb
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\Logging.pdb
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\ORM.pdb
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\Services.pdb
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\Common.pdb
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\DependencyResolution\obj\Debug\net8.0\DependencyResolution.csproj.AssemblyReference.cache
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\DependencyResolution\obj\Debug\net8.0\DependencyResolution.GeneratedMSBuildEditorConfig.editorconfig
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\DependencyResolution\obj\Debug\net8.0\DependencyResolution.AssemblyInfoInputs.cache
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\DependencyResolution\obj\Debug\net8.0\DependencyResolution.AssemblyInfo.cs
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\DependencyResolution\obj\Debug\net8.0\DependencyResolution.csproj.CoreCompileInputs.cache
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\DependencyResolution\obj\Debug\net8.0\DependencyResolution.csproj.CopyComplete
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\DependencyResolution\obj\Debug\net8.0\DependencyResolution.dll
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\DependencyResolution\obj\Debug\net8.0\refint\DependencyResolution.dll
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\DependencyResolution\obj\Debug\net8.0\DependencyResolution.pdb
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\DependencyResolution\obj\Debug\net8.0\ref\DependencyResolution.dll
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\DependencyResolution.deps.json
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\DependencyResolution.dll
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\DependencyResolution.pdb
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\Common.dll
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\DAO.dll
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\DTO.dll
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\Entities.dll
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\Logging.dll
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\ORM.dll
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\Services.dll
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\DAO.pdb
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\DTO.pdb
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\Entities.pdb
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\Logging.pdb
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\ORM.pdb
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\Services.pdb
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\DependencyResolution\bin\Debug\net8.0\Common.pdb
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\DependencyResolution\obj\Debug\net8.0\DependencyResolution.csproj.AssemblyReference.cache
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\DependencyResolution\obj\Debug\net8.0\DependencyResolution.GeneratedMSBuildEditorConfig.editorconfig
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\DependencyResolution\obj\Debug\net8.0\DependencyResolution.AssemblyInfoInputs.cache
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\DependencyResolution\obj\Debug\net8.0\DependencyResolution.AssemblyInfo.cs
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\DependencyResolution\obj\Debug\net8.0\DependencyResolution.csproj.CoreCompileInputs.cache
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\DependencyResolution\obj\Debug\net8.0\Dependen.4317E09B.Up2Date
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\DependencyResolution\obj\Debug\net8.0\DependencyResolution.dll
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\DependencyResolution\obj\Debug\net8.0\refint\DependencyResolution.dll
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\DependencyResolution\obj\Debug\net8.0\DependencyResolution.pdb
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\DependencyResolution\obj\Debug\net8.0\ref\DependencyResolution.dll

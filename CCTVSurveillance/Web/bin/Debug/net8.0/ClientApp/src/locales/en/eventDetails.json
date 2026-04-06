@@ -1,0 +1,20 @@
+{
+  "alertAt": "Alert At",
+  "eventAt": "Event At",
+  "alertType": "Alert Type",
+  "eventType": "Event Type",
+  "alertDescription": "Alert Description",
+  "eventDescription": "Event Description",
+  "detectedFaces": "Detected Faces & Behaviors",
+  "gender": "Gender",
+  "ageGroup": "Age Group",
+  "expression": "Expression",
+  "type": "Type",
+  "description": "Description",
+  "notes": "Notes",
+  "enterNotesPlaceholder": "Enter notes here...",
+  "sendNotifications": "Send notifications for this alert",
+  "pleaseEnterNotes": "Please enter the notes before submitting.",
+  "alertNotesSubmitted": "Alert Notes submitted successfully!",
+  "submitError": "An error occurred while submitting the notes"
+}

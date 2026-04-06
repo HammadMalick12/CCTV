@@ -1,0 +1,46 @@
+{
+  "columns": {
+    "fullName": "نام",
+    "emailAddress": "ای میل ایڈریس",
+    "phoneNumber": "فون نمبر",
+    "cnic": "شناختی کارڈ نمبر",
+    "serviceNumber": "سروس نمبر",
+    "roleName": "کردار"
+  },
+  "dialog": {
+    "addTitle": "صارف شامل کریں",
+    "updateTitle": "صارف کو اپ ڈیٹ کریں"
+  },
+  "fields": {
+    "firstName": "پہلا نام",
+    "lastName": "آخری نام",
+    "emailAddress": "ای میل ایڈریس",
+    "serviceNumber": "سروس نمبر",
+    "phone": "فون نمبر",
+    "cnic": "شناختی کارڈ نمبر",
+    "role": "صارف کا کردار"
+  },
+  "placeholders": {
+    "firstName": "پہلا نام درج کریں",
+    "lastName": "آخری نام درج کریں",
+    "emailAddress": "مثال: user@example.com",
+    "serviceNumber": "سروس نمبر درج کریں",
+    "phone": "+92 XXX-XXXXXXX",
+    "cnic": "XXXXX-XXXXXXX-X",
+    "selectRole": "کردار منتخب کریں"
+  },
+  "checkboxes": {
+    "enableNotifications": "اطلاعات فعال کریں",
+    "isActive": "فعال ہے"
+  },
+  "errors": {
+    "firstName": "پہلا نام درکار ہے",
+    "lastName": "آخری نام درکار ہے",
+    "emailRequired": "ای میل درکار ہے",
+    "emailInvalid": "غلط ای میل فارمیٹ",
+    "phone": "فون نمبر درکار ہے",
+    "cnic": "شناختی کارڈ نمبر درکار ہے",
+    "serviceNumber": "سروس نمبر درکار ہے",
+    "roleId": "کردار منتخب کرنا ضروری ہے"
+  }
+}

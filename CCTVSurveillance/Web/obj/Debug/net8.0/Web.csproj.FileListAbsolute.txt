@@ -1,0 +1,189 @@
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\appsettings.Development.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\appsettings.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\build\asset-manifest.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\build\manifest.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\package-lock.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\package.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\public\manifest.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ar\activityHistory.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ar\alertHistory.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ar\brandConfiguration.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ar\changePassword.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ar\channels.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ar\common.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ar\dashboard.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ar\emailConfiguration.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ar\eventDetails.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ar\eventHistory.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ar\login.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ar\roles.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ar\smsConfiguration.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ar\userManagement.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\en\activityHistory.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\en\alertHistory.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\en\brandConfiguration.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\en\changePassword.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\en\channels.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\en\common.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\en\dashboard.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\en\emailConfiguration.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\en\eventDetails.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\en\eventHistory.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\en\login.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\en\roles.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\en\smsConfiguration.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\en\userManagement.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\es\activityHistory.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\es\alertHistory.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\es\brandConfiguration.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\es\changePassword.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\es\channels.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\es\common.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\es\dashboard.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\es\emailConfiguration.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\es\eventDetails.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\es\eventHistory.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\es\login.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\es\roles.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\es\smsConfiguration.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\es\userManagement.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ur\activityHistory.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ur\alertHistory.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ur\brandConfiguration.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ur\changePassword.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ur\channels.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ur\common.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ur\dashboard.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ur\emailConfiguration.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ur\eventDetails.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ur\eventHistory.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ur\login.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ur\roles.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ur\smsConfiguration.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ur\userManagement.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\Web.staticwebassets.endpoints.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\Web.exe
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\Web.deps.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\Web.runtimeconfig.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\Web.dll
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\Web.pdb
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\obj\Debug\net8.0\Web.csproj.AssemblyReference.cache
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\obj\Debug\net8.0\Web.GeneratedMSBuildEditorConfig.editorconfig
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\obj\Debug\net8.0\Web.AssemblyInfoInputs.cache
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\obj\Debug\net8.0\Web.AssemblyInfo.cs
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\obj\Debug\net8.0\Web.csproj.CoreCompileInputs.cache
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\obj\Debug\net8.0\Web.MvcApplicationPartsAssemblyInfo.cs
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\obj\Debug\net8.0\Web.MvcApplicationPartsAssemblyInfo.cache
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\obj\Debug\net8.0\scopedcss\bundle\Web.styles.css
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\obj\Debug\net8.0\staticwebassets.build.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\obj\Debug\net8.0\staticwebassets.development.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\obj\Debug\net8.0\Web.csproj.Up2Date
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\obj\Debug\net8.0\Web.dll
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\obj\Debug\net8.0\refint\Web.dll
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\obj\Debug\net8.0\Web.pdb
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\obj\Debug\net8.0\Web.genruntimeconfig.cache
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\CCTVSurveillance\Web\obj\Debug\net8.0\ref\Web.dll
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\appsettings.Development.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\appsettings.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\build\asset-manifest.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\build\manifest.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\package-lock.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\package.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\public\manifest.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ar\activityHistory.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ar\alertHistory.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ar\brandConfiguration.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ar\changePassword.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ar\channels.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ar\common.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ar\dashboard.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ar\emailConfiguration.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ar\eventDetails.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ar\eventHistory.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ar\login.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ar\roles.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ar\smsConfiguration.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ar\userManagement.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\en\activityHistory.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\en\alertHistory.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\en\brandConfiguration.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\en\changePassword.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\en\channels.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\en\common.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\en\dashboard.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\en\emailConfiguration.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\en\eventDetails.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\en\eventHistory.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\en\login.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\en\roles.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\en\smsConfiguration.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\en\userManagement.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\es\activityHistory.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\es\alertHistory.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\es\brandConfiguration.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\es\changePassword.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\es\channels.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\es\common.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\es\dashboard.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\es\emailConfiguration.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\es\eventDetails.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\es\eventHistory.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\es\login.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\es\roles.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\es\smsConfiguration.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\es\userManagement.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ur\activityHistory.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ur\alertHistory.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ur\brandConfiguration.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ur\changePassword.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ur\channels.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ur\common.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ur\dashboard.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ur\emailConfiguration.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ur\eventDetails.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ur\eventHistory.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ur\login.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ur\roles.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ur\smsConfiguration.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\ClientApp\src\locales\ur\userManagement.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\Web.exe
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\Web.deps.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\Web.runtimeconfig.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\Web.dll
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\Web.pdb
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\Microsoft.OpenApi.dll
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\obj\Debug\net8.0\Web.csproj.AssemblyReference.cache
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\obj\Debug\net8.0\Web.GeneratedMSBuildEditorConfig.editorconfig
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\obj\Debug\net8.0\Web.AssemblyInfoInputs.cache
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\obj\Debug\net8.0\Web.AssemblyInfo.cs
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\obj\Debug\net8.0\Web.csproj.CoreCompileInputs.cache
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\obj\Debug\net8.0\Web.MvcApplicationPartsAssemblyInfo.cs
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\obj\Debug\net8.0\Web.MvcApplicationPartsAssemblyInfo.cache
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\obj\Debug\net8.0\staticwebassets.build.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\obj\Debug\net8.0\staticwebassets.development.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\obj\Debug\net8.0\staticwebassets\msbuild.Web.Microsoft.AspNetCore.StaticWebAssets.props
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\obj\Debug\net8.0\staticwebassets\msbuild.build.Web.props
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.Web.props
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.Web.props
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\obj\Debug\net8.0\staticwebassets.pack.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\obj\Debug\net8.0\scopedcss\bundle\Web.styles.css
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\obj\Debug\net8.0\Web.csproj.CopyComplete
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\obj\Debug\net8.0\Web.dll
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\obj\Debug\net8.0\refint\Web.dll
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\obj\Debug\net8.0\Web.pdb
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\obj\Debug\net8.0\Web.genruntimeconfig.cache
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\CCTVSurveillance\Web\obj\Debug\net8.0\ref\Web.dll

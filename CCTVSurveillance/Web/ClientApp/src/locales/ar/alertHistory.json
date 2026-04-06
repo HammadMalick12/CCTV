@@ -1,0 +1,12 @@
+{
+  "searchPlaceholder": "ابحث عن التنبيهات...",
+  "columns": {
+    "eventImage": "صورة الحدث",
+    "alertImage": "صورة التنبيه",
+    "eventDate": "تاريخ الحدث",
+    "location": "الموقع",
+    "eventType": "نوع الحدث",
+    "eventDescription": "وصف الحدث",
+    "eventNotes": "ملاحظات الحدث"
+  }
+}

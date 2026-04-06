@@ -1,0 +1,20 @@
+{
+  "alertAt": "تنبيه عند",
+  "eventAt": "حدث عند",
+  "alertType": "نوع التنبيه",
+  "eventType": "نوع الحدث",
+  "alertDescription": "وصف التنبيه",
+  "eventDescription": "وصف الحدث",
+  "detectedFaces": "الوجوه والسلوكيات المكتشفة",
+  "gender": "الجنس",
+  "ageGroup": "الفئة العمرية",
+  "expression": "التعبير",
+  "type": "النوع",
+  "description": "الوصف",
+  "notes": "ملاحظات",
+  "enterNotesPlaceholder": "أدخل الملاحظات هنا...",
+  "sendNotifications": "إرسال إشعارات لهذا التنبيه",
+  "pleaseEnterNotes": "يرجى إدخال الملاحظات قبل الإرسال.",
+  "alertNotesSubmitted": "تم إرسال ملاحظات التنبيه بنجاح!",
+  "submitError": "حدث خطأ أثناء إرسال الملاحظات"
+}

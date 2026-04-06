@@ -1,0 +1,12 @@
+{
+  "searchPlaceholder": "الارٹ تلاش کریں...",
+  "columns": {
+    "eventImage": "ایونٹ کی تصویر",
+    "alertImage": "الرٹ کی تصویر",
+    "eventDate": "ایونٹ کی تاریخ",
+    "location": "مقام",
+    "eventType": "ایونٹ کی قسم",
+    "eventDescription": "ایونٹ کی تفصیل",
+    "eventNotes": "ایونٹ نوٹس"
+  }
+}

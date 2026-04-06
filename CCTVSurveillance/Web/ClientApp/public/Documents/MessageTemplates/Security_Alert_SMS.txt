@@ -1,0 +1,5 @@
+Suspicious activity detected on CCTV:[EventType] at [Location] on [Timestamp].
+
+[staffNotes]
+
+Check footage and take action immediately.

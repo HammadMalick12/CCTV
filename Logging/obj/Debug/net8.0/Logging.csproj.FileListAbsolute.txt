@@ -1,0 +1,36 @@
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\Logging\bin\Debug\net8.0\Logging.deps.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\Logging\bin\Debug\net8.0\Logging.dll
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\Logging\bin\Debug\net8.0\Logging.pdb
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\Logging\obj\Debug\net8.0\Logging.csproj.AssemblyReference.cache
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\Logging\obj\Debug\net8.0\Logging.GeneratedMSBuildEditorConfig.editorconfig
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\Logging\obj\Debug\net8.0\Logging.AssemblyInfoInputs.cache
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\Logging\obj\Debug\net8.0\Logging.AssemblyInfo.cs
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\Logging\obj\Debug\net8.0\Logging.csproj.CoreCompileInputs.cache
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\Logging\obj\Debug\net8.0\Logging.dll
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\Logging\obj\Debug\net8.0\refint\Logging.dll
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\Logging\obj\Debug\net8.0\Logging.pdb
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\Logging\obj\Debug\net8.0\ref\Logging.dll
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\Logging\bin\Debug\net8.0\Logging.deps.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\Logging\bin\Debug\net8.0\Logging.dll
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\Logging\bin\Debug\net8.0\Logging.pdb
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\Logging\obj\Debug\net8.0\Logging.csproj.AssemblyReference.cache
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\Logging\obj\Debug\net8.0\Logging.GeneratedMSBuildEditorConfig.editorconfig
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\Logging\obj\Debug\net8.0\Logging.AssemblyInfoInputs.cache
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\Logging\obj\Debug\net8.0\Logging.AssemblyInfo.cs
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\Logging\obj\Debug\net8.0\Logging.csproj.CoreCompileInputs.cache
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\Logging\obj\Debug\net8.0\Logging.dll
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\Logging\obj\Debug\net8.0\refint\Logging.dll
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\Logging\obj\Debug\net8.0\Logging.pdb
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\Logging\obj\Debug\net8.0\ref\Logging.dll
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\Logging\bin\Debug\net8.0\Logging.deps.json
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\Logging\bin\Debug\net8.0\Logging.dll
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\Logging\bin\Debug\net8.0\Logging.pdb
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\Logging\obj\Debug\net8.0\Logging.csproj.AssemblyReference.cache
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\Logging\obj\Debug\net8.0\Logging.GeneratedMSBuildEditorConfig.editorconfig
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\Logging\obj\Debug\net8.0\Logging.AssemblyInfoInputs.cache
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\Logging\obj\Debug\net8.0\Logging.AssemblyInfo.cs
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\Logging\obj\Debug\net8.0\Logging.csproj.CoreCompileInputs.cache
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\Logging\obj\Debug\net8.0\Logging.dll
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\Logging\obj\Debug\net8.0\refint\Logging.dll
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\Logging\obj\Debug\net8.0\Logging.pdb
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\Logging\obj\Debug\net8.0\ref\Logging.dll

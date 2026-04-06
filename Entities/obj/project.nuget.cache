@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "nBKQAWlK5OA=",
+  "success": true,
+  "projectFilePath": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\Entities\\Entities.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\atl\\.nuget\\packages\\dapper\\2.0.78\\dapper.2.0.78.nupkg.sha512",
+    "C:\\Users\\atl\\.nuget\\packages\\dapper.contrib\\2.0.78\\dapper.contrib.2.0.78.nupkg.sha512",
+    "C:\\Users\\atl\\.nuget\\packages\\newtonsoft.json\\13.0.3\\newtonsoft.json.13.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

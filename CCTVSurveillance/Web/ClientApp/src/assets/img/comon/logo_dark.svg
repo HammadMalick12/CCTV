@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="800" viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+	<style>
+		.gov-title {
+		font-family: "Georgia", serif;
+		font-size: 56px;
+		font-weight: bold;
+		fill: #263238;
+		}
+		.gov-subtitle {
+		font-family: "Georgia", serif;
+		font-size: 26px;
+		letter-spacing: 6px;
+		fill: #1565C0;
+		}
+	</style>
+
+	<!-- Shield Background -->
+	<path d="M400 100 C500 100, 620 160, 620 260 C620 410, 480 580, 400 640 C320 580, 180 410, 180 260 C180 160, 300 100, 400 100 Z"
+		  fill="#E3F2FD" stroke="#1E88E5" stroke-width="10"/>
+
+	<!-- Camera Icon -->
+	<g transform="translate(270, 240)">
+		<rect x="0" y="40" width="160" height="60" rx="10" fill="#1E88E5"/>
+		<polygon points="160,60 220,40 220,100 160,80" fill="#1565C0"/>
+		<circle cx="180" cy="70" r="16" fill="#FF7043"/>
+		<circle cx="180" cy="70" r="8" fill="#263238"/>
+		<rect x="40" y="100" width="20" height="60" rx="5" fill="#5C6BC0"/>
+		<rect x="20" y="160" width="60" height="15" rx="5" fill="#5C6BC0"/>
+	</g>
+
+	<!-- Text -->
+	<text x="400" y="570" text-anchor="middle" class="gov-title">CCTV SURVEILLANCE</text>
+	<text x="400" y="620" text-anchor="middle" class="gov-subtitle">GOVERNMENT AGENCY</text>
+</svg>

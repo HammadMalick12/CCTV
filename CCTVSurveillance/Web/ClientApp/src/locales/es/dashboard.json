@@ -1,0 +1,38 @@
+{
+  "todayAlerts": "Alertas de Hoy",
+  "todayEvents": "Eventos de Hoy",
+  "activeUsers": "Usuarios Activos",
+  "activeCameras": "Cámaras Activas",
+  "offlineCameras": "Cámaras Fuera de Línea",
+
+  "alertsHistoryChart": "Historial de Alertas",
+  "latestEvents": "Últimos Eventos",
+  "latestAlerts": "Últimas Alertas",
+  "activeStaff": "Usuarios Activos",
+  "sessionHistory": "Historial de Sesiones",
+  "viewAll": "Ver Todo",
+  "eventsHistory": "Historial de Eventos",
+  "loadingData": "Cargando datos...",
+  "failedToFetchData": "Error al obtener los datos. Por favor, inténtalo de nuevo.",
+  "daysOption": {
+    "7": "7 Días",
+    "14": "14 Días",
+    "30": "30 Días",
+    "60": "60 Días"
+  },
+  "latestAlertsGrid": {
+    "alertType": "Tipo de Alerta",
+    "date": "Fecha",
+    "location": "Ubicación"
+  },
+  "loginHistoryGrid": {
+    "name": "Nombre",
+    "loginTime": "Hora de Inicio de Sesión",
+    "lotoutTime": "Hora de Cierre de Sesión"
+  },
+  "userSessionGrid": {
+    "name": "Nombre",
+    "role": "Rol",
+    "emailAddress": "Correo Electrónico"
+  }
+}

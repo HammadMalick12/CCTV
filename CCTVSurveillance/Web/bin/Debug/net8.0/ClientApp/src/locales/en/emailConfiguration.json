@@ -1,0 +1,45 @@
+{
+  "columns": {
+    "emailFrom": "Email From",
+    "smtpHost": "SMTP Host",
+    "smtpPort": "SMTP Port",
+    "smtpUser": "SMTP User",
+    "adminEmail": "Admin Email",
+    "configEmail": "Config Email",
+    "sendEmailEnable": "Email Sending Enabled"
+  },
+  "titles": {
+    "addEmailConfig": "Add Email Configuration",
+    "updateEmailConfig": "Update Email Configuration"
+  },
+  "labels": {
+    "emailFrom": "Email From",
+    "smtpHost": "SMTP Host",
+    "smtpPort": "SMTP Port",
+    "smtpUser": "SMTP User",
+    "smtpPass": "SMTP Password",
+    "adminEmail": "Admin Email",
+    "configEmail": "Configuration Email",
+    "enableEmailSending": "Enable Email Sending",
+    "isDefault": "Is Default",
+    "isActive": "Is Active"
+  },
+  "placeholders": {
+    "emailFrom": "noreply@example.com",
+    "smtpHost": "smtp.example.com",
+    "smtpPort": "587",
+    "smtpUser": "user@example.com",
+    "smtpPass": "••••••••",
+    "adminEmail": "admin@example.com",
+    "configEmail": "config@example.com"
+  },
+  "errors": {
+    "emailRequired": "Email From is required",
+    "invalidEmail": "Invalid email format",
+    "maxChars": "Maximum 100 characters allowed",
+    "smtpHostRequired": "SMTP Host is required",
+    "smtpPortRequired": "SMTP Port is required",
+    "smtpUserRequired": "SMTP User is required",
+    "smtpPassRequired": "SMTP Password is required"
+  }
+}

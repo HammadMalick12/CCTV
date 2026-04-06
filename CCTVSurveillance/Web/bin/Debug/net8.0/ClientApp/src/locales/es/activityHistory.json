@@ -1,0 +1,9 @@
+{
+  "searchPlaceholder": "Buscar registros...",
+  "columns": {
+    "entityName": "Nombre de usuario",
+    "area": "Área",
+    "activity": "Actividad",
+    "details": "Detalles"
+  }
+}

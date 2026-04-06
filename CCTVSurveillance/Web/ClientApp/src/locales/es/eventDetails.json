@@ -1,0 +1,20 @@
+{
+  "alertAt": "Alerta en",
+  "eventAt": "Evento en",
+  "alertType": "Tipo de Alerta",
+  "eventType": "Tipo de Evento",
+  "alertDescription": "Descripción de la Alerta",
+  "eventDescription": "Descripción del Evento",
+  "detectedFaces": "Rostros y Comportamientos Detectados",
+  "gender": "Género",
+  "ageGroup": "Grupo de Edad",
+  "expression": "Expresión",
+  "type": "Tipo",
+  "description": "Descripción",
+  "notes": "Notas",
+  "enterNotesPlaceholder": "Ingrese notas aquí...",
+  "sendNotifications": "Enviar notificaciones para esta alerta",
+  "pleaseEnterNotes": "Por favor, ingrese las notas antes de enviar.",
+  "alertNotesSubmitted": "¡Notas de alerta enviadas con éxito!",
+  "submitError": "Ocurrió un error al enviar las notas"
+}

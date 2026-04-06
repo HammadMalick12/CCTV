@@ -1,0 +1,31 @@
+{
+  "email": "Email",
+  "enterYourEmail": "Enter your email",
+  "emailRequired": "Email is required.",
+  "invalidEmail": "Invalid email format.",
+  "password": "Password",
+  "enterYourPassword": "Enter your password",
+  "passwordRequired": "Password is required.",
+  "passwordMinLength": "Password must be at least 6 characters.",
+  "select_language": "Select Language",
+  "login": "Login",
+  "invalidCredentials": "The provided credentials are incorrect.",
+  "emailNotConfirmed": "Your email is not confirmed. Please contact support.",
+  "accountNotActive": "Your account is not active. Please contact support.",
+  "accountLocked": "Your account has been locked. Please contact your administrator.",
+  "defaultError": "Failed to login. Please contact the administrator.",
+  "loading": "Loading...",
+
+
+  "latestAlerts": "Latest Alerts",
+  "eventsMonitored": "Events Monitored",
+  "activeUsers": "Active Users",
+  "activeCameras": "Active Cameras",
+  "offlineCameras": "Offline Cameras",
+  "alertsHistory": "Alerts History",
+  "latestEvents": "Latest Events",
+  "listViewOfAlerts": "List View of Alerts",
+  "activeSurveillanceStaff": "ACTIVE SURVEILLANCE STAFF",
+  "loginLogoutHistory": "Login/Logout History",
+  "viewAll": "View All"
+}

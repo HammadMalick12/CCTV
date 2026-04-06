@@ -1,0 +1,21 @@
+{
+  "roleName": "Nombre del rol",
+  "roleDescription": "Descripción del rol",
+  "permissions": "Permisos",
+  "titles": {
+    "addRole": "Agregar rol",
+    "updateRole": "Actualizar rol"
+  },
+  "labels": {
+    "roleName": "Nombre del rol",
+    "description": "Descripción",
+    "landingPage": "Página de inicio",
+    "isActive": "Está activo",
+    "permissions": "Permisos"
+  },
+  "errors": {
+    "roleNameRequired": "El nombre del rol es obligatorio",
+    "landingPageRequired": "La página de inicio es obligatoria",
+    "landingPageMustBeIncluded": "La página de inicio seleccionada también debe estar incluida en los permisos asignados"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "columns": {
+    "cameraName": "کیمرا کا نام",
+    "ipAddress": "آئی پی ایڈریس",
+    "protocol": "پروٹوکول"
+  },
+  "status": {
+    "online": "آن لائن",
+    "offline": "آف لائن"
+  }
+}

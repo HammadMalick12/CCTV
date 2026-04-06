@@ -1,0 +1,11 @@
+{
+  "columns": {
+    "cameraName": "اسم الكاميرا",
+    "ipAddress": "عنوان IP",
+    "protocol": "البروتوكول"
+  },
+  "status": {
+    "online": "متصل",
+    "offline": "غير متصل"
+  }
+}

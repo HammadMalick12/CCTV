@@ -1,0 +1,9 @@
+{
+  "searchPlaceholder": "لاگز تلاش کریں...",
+  "columns": {
+    "entityName": "صارف کا نام",
+    "area": "علاقہ",
+    "activity": "سرگرمی",
+    "details": "تفصیلات"
+  }
+}

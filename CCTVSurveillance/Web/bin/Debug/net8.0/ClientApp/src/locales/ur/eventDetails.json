@@ -1,0 +1,20 @@
+{
+  "alertAt": "الرٹ پر",
+  "eventAt": "واقعہ پر",
+  "alertType": "الرٹ کی قسم",
+  "eventType": "واقعہ کی قسم",
+  "alertDescription": "الرٹ کی تفصیل",
+  "eventDescription": "واقعہ کی تفصیل",
+  "detectedFaces": "پتہ لگائے گئے چہرے اور رویے",
+  "gender": "صنف",
+  "ageGroup": "عمر کا گروپ",
+  "expression": "تاثر",
+  "type": "قسم",
+  "description": "تفصیل",
+  "notes": "نوٹس",
+  "enterNotesPlaceholder": "یہاں نوٹس درج کریں...",
+  "sendNotifications": "اس الرٹ کے لیے اطلاع بھیجیں",
+  "pleaseEnterNotes": "براہ کرم جمع کرانے سے پہلے نوٹس درج کریں۔",
+  "alertNotesSubmitted": "الرٹ نوٹس کامیابی سے جمع ہو گئے!",
+  "submitError": "نوٹس جمع کرتے وقت کوئی خرابی پیش آئی"
+}

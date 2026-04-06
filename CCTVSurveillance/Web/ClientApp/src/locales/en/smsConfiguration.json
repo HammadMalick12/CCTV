@@ -1,0 +1,7 @@
+{
+  "columns": {
+    "ipAddress": "IP Address",
+    "port": "Port",
+    "sendSmsEnable": "Sending SMS Enabled"
+  }
+}

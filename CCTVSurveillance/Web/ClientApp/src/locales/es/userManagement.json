@@ -1,0 +1,46 @@
+{
+  "columns": {
+    "fullName": "Nombre",
+    "emailAddress": "Dirección de correo",
+    "phoneNumber": "Teléfono",
+    "cnic": "CNIC",
+    "serviceNumber": "Número de servicio",
+    "roleName": "Rol"
+  },
+  "dialog": {
+    "addTitle": "Agregar usuario",
+    "updateTitle": "Actualizar usuario"
+  },
+  "fields": {
+    "firstName": "Nombre",
+    "lastName": "Apellido",
+    "emailAddress": "Dirección de correo",
+    "serviceNumber": "Número de servicio",
+    "phone": "Teléfono",
+    "cnic": "CNIC",
+    "role": "Rol de usuario"
+  },
+  "placeholders": {
+    "firstName": "Ingrese el nombre",
+    "lastName": "Ingrese el apellido",
+    "emailAddress": "ej. usuario@ejemplo.com",
+    "serviceNumber": "Número de servicio",
+    "phone": "+92 XXX-XXXXXXX",
+    "cnic": "XXXXX-XXXXXXX-X",
+    "selectRole": "Seleccionar rol"
+  },
+  "checkboxes": {
+    "enableNotifications": "Habilitar notificaciones",
+    "isActive": "Está activo"
+  },
+  "errors": {
+    "firstName": "El nombre es obligatorio",
+    "lastName": "El apellido es obligatorio",
+    "emailRequired": "El correo electrónico es obligatorio",
+    "emailInvalid": "Formato de correo electrónico inválido",
+    "phone": "El teléfono es obligatorio",
+    "cnic": "El CNIC es obligatorio",
+    "serviceNumber": "El número de servicio es obligatorio",
+    "roleId": "El rol es obligatorio"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "searchPlaceholder": "Buscar alertas...",
+  "columns": {
+    "eventImage": "Imagen del evento",
+    "alertImage": "Imagen de la alerta",
+    "eventDate": "Fecha del evento",
+    "location": "Ubicación",
+    "eventType": "Tipo de evento",
+    "eventDescription": "Descripción del evento",
+    "eventNotes": "Notas del evento"
+  }
+}

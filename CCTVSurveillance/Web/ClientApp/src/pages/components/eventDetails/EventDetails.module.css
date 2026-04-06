@@ -1,0 +1,84 @@
+.dialogContainer {
+    width: 60%;
+    max-width: 60% !important;
+    background-color: #D7D7D7 !important;
+    border-radius: 20px !important;
+    padding: 20px;
+}
+@media (max-width: 750px) {
+    .dialogContainer {
+        width:90%;
+        max-width: 90%;
+    }
+}
+.leftContent {
+    padding: 8px
+}
+.detectedInfo {
+    padding-left: 20px;
+}
+.detectedImg img {
+    box-shadow: 0px 2px 10px 5px #32325D40;
+    border-radius: 13px;
+}
+.detectedInfo h3 {
+    margin: 7px 0;
+    color: #242424;
+    font-size: 20px; 
+}
+.rightContent {
+    padding: 8px
+}
+.textBox {
+    box-shadow: 0px 2px 16px 0px #0E1E2552;
+    border-top-right-radius: 15px;
+    background-color: white;
+    border-top-left-radius: 15px;
+    padding: 15px;
+}
+.textBox h3 {
+    margin: 0px 0px 10px 0;
+    color: #242424;
+    font-size: 20px;
+}
+.textArea textarea{
+    background: #f0f7c3;
+    border: 1px solid #a2a2a2;
+    width: 100%;
+    border-radius: 9px;
+    min-height: 250px;
+    max-height: 250px;
+    padding: 10px;
+    font-size: 13px;
+}
+.submit {
+    text-align: right;
+    margin: 8px 0;
+}
+.submit button {
+    background: #3562A3;
+    color: white;
+    padding: 8px 25px;
+    text-transform: capitalize;
+    border-radius: 8px;
+}
+.submit button:hover {
+    background:#4a7fcc;
+}
+.stopBtn {
+    text-align: center;
+}
+.stopBtn button {
+    background: #E03742;
+    color: white;
+    padding: 3px 25px;
+    text-transform: capitalize;
+    border-radius: 8px;
+    font-size: 29px;
+    margin: 19px 0;
+    box-shadow: 0px 6px 29.16px 0px #00000059;
+    min-width: 160px;
+}
+.stopBtn button:hover {
+    background:#fa424e;
+}

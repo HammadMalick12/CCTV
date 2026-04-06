@@ -1,0 +1,51 @@
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\ORM\bin\Debug\net8.0\ORM.deps.json
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\ORM\bin\Debug\net8.0\ORM.dll
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\ORM\bin\Debug\net8.0\ORM.pdb
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\ORM\bin\Debug\net8.0\Common.dll
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\ORM\bin\Debug\net8.0\Entities.dll
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\ORM\bin\Debug\net8.0\Common.pdb
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\ORM\bin\Debug\net8.0\Entities.pdb
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\ORM\obj\Debug\net8.0\ORM.csproj.AssemblyReference.cache
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\ORM\obj\Debug\net8.0\ORM.GeneratedMSBuildEditorConfig.editorconfig
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\ORM\obj\Debug\net8.0\ORM.AssemblyInfoInputs.cache
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\ORM\obj\Debug\net8.0\ORM.AssemblyInfo.cs
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\ORM\obj\Debug\net8.0\ORM.csproj.CoreCompileInputs.cache
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\ORM\obj\Debug\net8.0\ORM.csproj.Up2Date
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\ORM\obj\Debug\net8.0\ORM.dll
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\ORM\obj\Debug\net8.0\refint\ORM.dll
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\ORM\obj\Debug\net8.0\ORM.pdb
+D:\A1Global\CCTV\A1GlobalProjects\CCTV Surveillance\CCTVSurveillance-V2\ORM\obj\Debug\net8.0\ref\ORM.dll
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\ORM\bin\Debug\net8.0\ORM.deps.json
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\ORM\bin\Debug\net8.0\ORM.dll
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\ORM\bin\Debug\net8.0\ORM.pdb
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\ORM\bin\Debug\net8.0\Common.dll
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\ORM\bin\Debug\net8.0\Entities.dll
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\ORM\bin\Debug\net8.0\Common.pdb
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\ORM\bin\Debug\net8.0\Entities.pdb
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\ORM\obj\Debug\net8.0\ORM.csproj.AssemblyReference.cache
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\ORM\obj\Debug\net8.0\ORM.GeneratedMSBuildEditorConfig.editorconfig
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\ORM\obj\Debug\net8.0\ORM.AssemblyInfoInputs.cache
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\ORM\obj\Debug\net8.0\ORM.AssemblyInfo.cs
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\ORM\obj\Debug\net8.0\ORM.csproj.CoreCompileInputs.cache
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\ORM\obj\Debug\net8.0\ORM.csproj.CopyComplete
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\ORM\obj\Debug\net8.0\ORM.dll
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\ORM\obj\Debug\net8.0\refint\ORM.dll
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\ORM\obj\Debug\net8.0\ORM.pdb
+E:\A1GlobalTechnologies\CCTVSurveillance-V2\ORM\obj\Debug\net8.0\ref\ORM.dll
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\ORM\bin\Debug\net8.0\ORM.deps.json
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\ORM\bin\Debug\net8.0\ORM.dll
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\ORM\bin\Debug\net8.0\ORM.pdb
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\ORM\bin\Debug\net8.0\Common.dll
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\ORM\bin\Debug\net8.0\Entities.dll
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\ORM\bin\Debug\net8.0\Common.pdb
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\ORM\bin\Debug\net8.0\Entities.pdb
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\ORM\obj\Debug\net8.0\ORM.csproj.AssemblyReference.cache
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\ORM\obj\Debug\net8.0\ORM.GeneratedMSBuildEditorConfig.editorconfig
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\ORM\obj\Debug\net8.0\ORM.AssemblyInfoInputs.cache
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\ORM\obj\Debug\net8.0\ORM.AssemblyInfo.cs
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\ORM\obj\Debug\net8.0\ORM.csproj.CoreCompileInputs.cache
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\ORM\obj\Debug\net8.0\ORM.csproj.Up2Date
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\ORM\obj\Debug\net8.0\ORM.dll
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\ORM\obj\Debug\net8.0\refint\ORM.dll
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\ORM\obj\Debug\net8.0\ORM.pdb
+D:\CCTVSurveillance-V2\CCTVSurveillance-V2\ORM\obj\Debug\net8.0\ref\ORM.dll

@@ -1,0 +1,12 @@
+{
+  "searchPlaceholder": "Search alerts...",
+  "columns": {
+    "eventImage": "Event Image",
+    "alertImage": "Alert Image",
+    "eventDate": "Event Date",
+    "location": "Location",
+    "eventType": "Event Type",
+    "eventDescription": "Event Description",
+    "eventNotes": "Event Notes"
+  }
+}

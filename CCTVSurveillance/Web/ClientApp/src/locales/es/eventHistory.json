@@ -1,0 +1,20 @@
+{
+  "title": "Resumen de Eventos",
+  "searchPlaceholder": "Buscar eventos...",
+  "export": "Exportar",
+  "exportError": "Error al exportar",
+  "fetchError": "Error al obtener eventos",
+  "columns": {
+    "image": "Imagen",
+    "alertImage": "Imagen de Alerta",
+    "eventDate": "Fecha del Evento",
+    "location": "Ubicación",
+    "eventType": "Tipo de Evento",
+    "eventDescription": "Descripción del Evento",
+    "action": "Acción",
+    "viewEvent": "Ver Evento",
+    "color": "Color",
+    "unknownCamera": "Cámara Desconocida",
+    "noDate": "Sin Fecha"
+  }
+}

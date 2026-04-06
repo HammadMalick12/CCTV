@@ -1,0 +1,20 @@
+{
+  "title": "ملخص الأحداث",
+  "searchPlaceholder": "ابحث عن الأحداث...",
+  "export": "تصدير",
+  "exportError": "فشل التصدير",
+  "fetchError": "فشل في جلب الأحداث",
+  "columns": {
+    "image": "صورة",
+    "alertImage": "صورة التنبيه",
+    "eventDate": "تاريخ الحدث",
+    "location": "الموقع",
+    "eventType": "نوع الحدث",
+    "eventDescription": "وصف الحدث",
+    "action": "الإجراء",
+    "viewEvent": "عرض الحدث",
+    "color": "اللون",
+    "unknownCamera": "كاميرا غير معروفة",
+    "noDate": "لا يوجد تاريخ"
+  }
+}

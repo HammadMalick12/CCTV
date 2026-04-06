@@ -1,0 +1,21 @@
+{
+  "roleName": "Role Name",
+  "roleDescription": "Role Description",
+  "permissions": "Permissions",
+  "titles": {
+    "addRole": "Add Role",
+    "updateRole": "Update Role"
+  },
+  "labels": {
+    "roleName": "Role Name",
+    "description": "Description",
+    "landingPage": "Landing Page",
+    "isActive": "Is Active",
+    "permissions": "Permissions"
+  },
+  "errors": {
+    "roleNameRequired": "Role name is required",
+    "landingPageRequired": "Landing page is required",
+    "landingPageMustBeIncluded": "Selected landing page must also be included in assigned permissions"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{33662939-03D9-4EA9-96E1-EE3DA577C8A9}|CCTVSurveillance\\CCTVSurveillance.Server\\CCTVSurveillance.Server.csproj|d:\\cctvsurveillance-v2\\cctvsurveillance-v2\\cctvsurveillance\\cctvsurveillance.server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{33662939-03D9-4EA9-96E1-EE3DA577C8A9}|CCTVSurveillance\\CCTVSurveillance.Server\\CCTVSurveillance.Server.csproj|solutionrelative:cctvsurveillance\\cctvsurveillance.server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33662939-03D9-4EA9-96E1-EE3DA577C8A9}|CCTVSurveillance\\CCTVSurveillance.Server\\CCTVSurveillance.Server.csproj|d:\\cctvsurveillance-v2\\cctvsurveillance-v2\\cctvsurveillance\\cctvsurveillance.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33662939-03D9-4EA9-96E1-EE3DA577C8A9}|CCTVSurveillance\\CCTVSurveillance.Server\\CCTVSurveillance.Server.csproj|solutionrelative:cctvsurveillance\\cctvsurveillance.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6101EE58-15AB-4C39-BDE8-F8E4E2270A0D}|DTO\\DTO.csproj|d:\\cctvsurveillance-v2\\cctvsurveillance-v2\\dto\\dtos\\common\\detectionsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6101EE58-15AB-4C39-BDE8-F8E4E2270A0D}|DTO\\DTO.csproj|solutionrelative:dto\\dtos\\common\\detectionsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c9c0ae26-aa77-11d2-b3f0-0000f87570ee}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\CCTVSurveillance\\CCTVSurveillance.Server\\appsettings.json",
+              "RelativeDocumentMoniker": "CCTVSurveillance\\CCTVSurveillance.Server\\appsettings.json",
+              "ToolTip": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\CCTVSurveillance\\CCTVSurveillance.Server\\appsettings.json",
+              "RelativeToolTip": "CCTVSurveillance\\CCTVSurveillance.Server\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-27T15:53:53.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DetectionSettings.cs",
+              "DocumentMoniker": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\DTO\\DTOs\\Common\\DetectionSettings.cs",
+              "RelativeDocumentMoniker": "DTO\\DTOs\\Common\\DetectionSettings.cs",
+              "ToolTip": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\DTO\\DTOs\\Common\\DetectionSettings.cs",
+              "RelativeToolTip": "DTO\\DTOs\\Common\\DetectionSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T12:08:51.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\CCTVSurveillance\\CCTVSurveillance.Server\\Program.cs",
+              "RelativeDocumentMoniker": "CCTVSurveillance\\CCTVSurveillance.Server\\Program.cs",
+              "ToolTip": "D:\\CCTVSurveillance-V2\\CCTVSurveillance-V2\\CCTVSurveillance\\CCTVSurveillance.Server\\Program.cs",
+              "RelativeToolTip": "CCTVSurveillance\\CCTVSurveillance.Server\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T19:40:03.356Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
